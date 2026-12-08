@@ -109,33 +109,11 @@ export const ClockIcon = (props: IconProps) => (
   </Icon>
 );
 
-export const LungsIcon = (props: IconProps) => (
-  <Icon {...props}>
-    <path d="M12 3v8M12 11l-2.5 2M12 11l2.5 2" />
-    <path d="M8.5 7.5C6 7.5 3 11 3 16.5 3 19 4.5 20 6 20s3.5-.8 3.5-3.5V9.5a2 2 0 0 0-1-2z" />
-    <path d="M15.5 7.5C18 7.5 21 11 21 16.5 21 19 19.5 20 18 20s-3.5-.8-3.5-3.5V9.5a2 2 0 0 1 1-2z" />
-  </Icon>
-);
-
-export const SearchIcon = (props: IconProps) => (
-  <Icon {...props}>
-    <circle cx="11" cy="11" r="7" />
-    <path d="M20 20l-4-4" />
-  </Icon>
-);
-
 export const TargetIcon = (props: IconProps) => (
   <Icon {...props}>
     <circle cx="12" cy="12" r="9" />
     <circle cx="12" cy="12" r="5" />
     <circle cx="12" cy="12" r="1" />
-  </Icon>
-);
-
-export const FlaskIcon = (props: IconProps) => (
-  <Icon {...props}>
-    <path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3" />
-    <path d="M7 15h10" />
   </Icon>
 );
 
