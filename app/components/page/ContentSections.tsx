@@ -66,7 +66,7 @@ export function ContentSections({ sections, icons = [] }: ContentSectionsProps) 
                       width={192}
                       height={192}
                       loading="lazy"
-                      className="size-24 shrink-0 object-contain sm:size-28 dark:rounded-2xl dark:bg-white dark:p-1.5"
+                      className="size-16 shrink-0 object-contain sm:size-20 dark:rounded-2xl dark:bg-white dark:p-1.5"
                     />
                   ) : (
                     Icon && (
