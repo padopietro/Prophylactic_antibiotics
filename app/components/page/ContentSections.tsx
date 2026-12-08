@@ -13,6 +13,16 @@ export function ContentSections({ sections }: { sections: TextSection[] }) {
               {section.paragraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
+              {section.items && (
+                <ul className="space-y-3">
+                  {section.items.map((item) => (
+                    <li key={item} className="flex gap-3">
+                      <span className="mt-3 size-1.5 shrink-0 rounded-full bg-brand-500" aria-hidden="true" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
             </div>
           </section>
         ))}

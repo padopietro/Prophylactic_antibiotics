@@ -15,6 +15,8 @@ export interface SeoCopy {
 export interface TextSection {
   heading: string;
   paragraphs: string[];
+  /** Optional bullet list rendered after the paragraphs. */
+  items?: string[];
 }
 
 export interface ContentPageCopy {
@@ -25,11 +27,8 @@ export interface ContentPageCopy {
   sections: TextSection[];
 }
 
-export interface LinkCardCopy {
-  title: string;
-  description: string;
-  cta: string;
-}
+export type QuickLinkId =
+  "originalStudies" | "readPaper" | "healthcareProfessionals" | "patientsPublic" | "translations";
 
 export interface Dictionary {
   common: {
@@ -62,25 +61,17 @@ export interface Dictionary {
         lead: string;
         primaryCta: string;
         secondaryCta: string;
+        /** Key figures shown under the hero, e.g. { value: "150", label: "centres" }. */
+        facts: Array<{ value: string; label: string }>;
       };
-      audiences: {
-        heading: string;
-        healthcareProfessionals: LinkCardCopy;
-        patientsPublic: LinkCardCopy;
-      };
+      quickLinks: { heading: string } & Record<QuickLinkId, { title: string; description: string }>;
       design: {
         heading: string;
         intro: string;
         steps: Array<{ title: string; description: string }>;
       };
-      resources: {
-        heading: string;
-        protocol: LinkCardCopy;
-        publication: LinkCardCopy;
-        translations: LinkCardCopy;
-      };
       quote: { text: string; author: string; role: string };
-      sponsors: { heading: string; intro: string };
+      institutions: { heading: string; intro: string };
     };
     about: ContentPageCopy;
     healthcareProfessionals: ContentPageCopy & { dataCollectionCta: string };

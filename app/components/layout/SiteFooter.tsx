@@ -53,10 +53,12 @@ export function SiteFooter() {
               <MailIcon className="size-4" />
               {CONTACT.email}
             </a>
-            <a href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className={`flex items-center gap-2 ${linkClass}`}>
-              <PhoneIcon className="size-4" />
-              {CONTACT.phone}
-            </a>
+            {CONTACT.phone && (
+              <a href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className={`flex items-center gap-2 ${linkClass}`}>
+                <PhoneIcon className="size-4" />
+                {CONTACT.phone}
+              </a>
+            )}
           </address>
 
           {SOCIAL_LINKS.length > 0 && (

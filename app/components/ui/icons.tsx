@@ -67,6 +67,37 @@ export const GlobeIcon = (props: IconProps) => (
   </Icon>
 );
 
+export const BookOpenIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M12 6.5C10 5 7.2 4.5 3 4.5v14c4.2 0 7 .5 9 2 2-1.5 4.8-2 9-2v-14c-4.2 0-7 .5-9 2z" />
+    <path d="M12 6.5v14M15 9h3M15 12h3M6 9h3M6 12h3" />
+  </Icon>
+);
+
+export const ArticleIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <rect x="4" y="3" width="13" height="18" rx="2" />
+    <path d="M8 7h5M8 11h5M8 15h3" />
+    <circle cx="17.5" cy="16.5" r="2.5" />
+    <path d="M19.3 18.3L21 20" />
+  </Icon>
+);
+
+export const StethoscopeIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M5 3H4a1 1 0 0 0-1 1v4a5 5 0 0 0 10 0V4a1 1 0 0 0-1-1h-1" />
+    <path d="M8 13v2a5 5 0 0 0 10 0v-2" />
+    <circle cx="18" cy="11" r="2" />
+  </Icon>
+);
+
+export const HeartPulseIcon = (props: IconProps) => (
+  <Icon {...props}>
+    <path d="M19.5 13.6L12 21l-7.5-7.4A5 5 0 1 1 12 7a5 5 0 1 1 7.5 6.6z" />
+    <path d="M3.5 12H8l1.5-3 3 6 1.5-3h6" />
+  </Icon>
+);
+
 export const MailIcon = (props: IconProps) => (
   <Icon {...props}>
     <rect x="3" y="5" width="18" height="14" rx="2" />

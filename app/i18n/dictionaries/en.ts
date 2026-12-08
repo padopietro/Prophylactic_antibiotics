@@ -1,8 +1,7 @@
 import type { Dictionary } from "../types";
 
 /**
- * English (default locale).
- * TODO(content): every text marked as placeholder will be replaced with final copy.
+ * English (default locale). Content based on the PATHOS study protocol.
  */
 export const en: Dictionary = {
   common: {
@@ -26,7 +25,8 @@ export const en: Dictionary = {
     studyProgress: "Study progress",
   },
   footer: {
-    tagline: "An international collaborative study on prophylactic antibiotics. Placeholder text to be replaced.",
+    tagline:
+      "PATHOS – Prophylactic Antibiotics in THOracic trauma, an international observational study of antibiotic use in adults with rib fractures.",
     contactHeading: "Contact",
     navigationHeading: "Explore",
     followHeading: "Follow us",
@@ -35,137 +35,307 @@ export const en: Dictionary = {
   pages: {
     home: {
       seo: {
-        title: "Prophylactic Antibiotics Study | International Research",
+        title: "PATHOS Study | Prophylactic Antibiotics in Rib Fractures",
         description:
-          "An international study on antibiotic prophylaxis: study design, resources for healthcare professionals, patient information and recruitment progress.",
+          "PATHOS is an international observational study of prophylactic antibiotic use in adults with rib fractures after blunt thoracic trauma, across 150 centres.",
       },
       hero: {
-        eyebrow: "International collaborative study",
-        title: "Improving the use of prophylactic antibiotics worldwide",
-        lead: "Placeholder summary of the study: its aim, population and why it matters. This text will be replaced with the final copy.",
-        primaryCta: "Read the publication",
+        eyebrow: "International observational study · Data collection 2027",
+        title: "Prophylactic antibiotics in blunt thoracic trauma and rib fractures",
+        lead: "Pneumonia is one of the most serious complications of rib fractures, yet there is no evidence on whether patients who do not need a chest drain should receive preventive antibiotics. PATHOS will describe how antibiotics are used for these patients around the world.",
+        primaryCta: "Join as a centre",
         secondaryCta: "About the study",
+        facts: [
+          { value: "150", label: "Target centres" },
+          { value: "3,000", label: "Target patients" },
+          { value: "30 days", label: "Data collection window" },
+        ],
       },
-      audiences: {
-        heading: "Find the information for you",
+      quickLinks: {
+        heading: "Explore PATHOS",
+        originalStudies: {
+          title: "Original study documents",
+          description: "Protocol, data collection forms and supporting documents.",
+        },
+        readPaper: {
+          title: "Read the paper",
+          description: "Published protocol and results, free to read in open-access journals.",
+        },
         healthcareProfessionals: {
           title: "For healthcare professionals",
-          description: "Protocol, eligibility criteria, data collection and how to join as a centre.",
-          cta: "Information for clinicians",
+          description: "Eligibility, data collection with REDCap and how to join as a centre.",
         },
         patientsPublic: {
-          title: "For patients and the public",
-          description: "What the study is about, what it means for patients and how data is protected.",
-          cta: "Information for patients",
+          title: "For patients and public",
+          description: "What the study is about and how information is protected.",
+        },
+        translations: {
+          title: "Translations",
+          description: "Study materials in other languages.",
         },
       },
       design: {
         heading: "Study design",
-        intro: "Placeholder introduction to the study methodology.",
+        intro:
+          "A prospective, international, multicentre cohort study of adults with radiologically confirmed rib fractures from blunt thoracic trauma.",
         steps: [
-          { title: "Eligible centres", description: "Placeholder: which hospitals can take part." },
-          { title: "Inclusion criteria", description: "Placeholder: which patients are included." },
-          { title: "Follow-up", description: "Placeholder: duration and method of follow-up." },
-          { title: "Collaborative authorship", description: "Placeholder: how collaborators are credited." },
+          {
+            title: "Centres worldwide",
+            description:
+              "Hospitals recruited through existing trauma networks, across continents, income levels and healthcare systems, including at least one major trauma centre per country.",
+          },
+          {
+            title: "Eligible patients",
+            description:
+              "Adults (18 years or over) attending the emergency department with one or more radiologically confirmed rib fractures, whether discharged or admitted.",
+          },
+          {
+            title: "30-day data collection",
+            description:
+              "Each centre includes all eligible patients over a 30-day window between April and December 2027, with follow-up to discharge, day 30 of hospital stay or death.",
+          },
+          {
+            title: "Local study teams",
+            description:
+              "One local lead and up to three collaborators per centre enter data into REDCap; independent validators check 10% of cases in selected centres.",
+          },
         ],
       },
-      resources: {
-        heading: "Study resources",
-        protocol: {
-          title: "Study protocol",
-          description: "Full protocol and supporting documents.",
-          cta: "View protocol",
-        },
-        publication: {
-          title: "Publication",
-          description: "Peer-reviewed results of the study.",
-          cta: "Read the paper",
-        },
-        translations: {
-          title: "Translations",
-          description: "Study materials available in multiple languages.",
-          cta: "Browse translations",
-        },
-      },
       quote: {
-        text: "Placeholder quote about the study's impact and the strength of global collaboration.",
-        author: "Name Surname",
-        role: "Chief Investigator",
+        text: "PATHOS will provide important baseline evidence on the scale and variability of prophylactic antibiotic use in this population, to support the design of a future randomised controlled trial.",
+        author: "PATHOS Steering Committee",
+        role: "Study protocol",
       },
-      sponsors: {
-        heading: "Supported by",
-        intro: "The study is made possible by the following organisations.",
+      institutions: {
+        heading: "Steering committee institutions",
+        intro:
+          "PATHOS is sponsored by Oxford University Hospitals NHS Foundation Trust and led by a multidisciplinary steering committee from these institutions.",
       },
     },
     about: {
       seo: {
-        title: "About the Study | Prophylactic Antibiotics Study",
+        title: "About PATHOS | Antibiotics for Rib Fractures Study",
         description:
-          "Background, aims and steering committee of the international prophylactic antibiotics study. Learn why the study matters and who leads it.",
+          "Why PATHOS is needed: background on blunt chest trauma, pneumonia after rib fractures, the evidence gap on prophylactic antibiotics, study aims and committee.",
       },
-      eyebrow: "About",
-      title: "About the study",
-      lead: "Placeholder lead paragraph describing the study background.",
+      eyebrow: "About the study",
+      title: "Why PATHOS is needed",
+      lead: "PATHOS (Prophylactic Antibiotics in THOracic trauma – observational Study) is a prospective international cohort study that will characterise antibiotic use and clinical outcomes in adults with rib fractures from blunt thoracic trauma.",
       sections: [
-        { heading: "Background", paragraphs: ["Placeholder paragraph."] },
-        { heading: "Aims", paragraphs: ["Placeholder paragraph."] },
-        { heading: "Steering committee", paragraphs: ["Placeholder paragraph."] },
+        {
+          heading: "A global burden",
+          paragraphs: [
+            "Blunt thoracic trauma accounts for more than 15% of all trauma-related admissions to emergency departments worldwide and is an independent predictor of mortality. Rib fractures are the most frequent injury associated with blunt chest trauma.",
+            "The Global Burden of Disease Study 2019 estimated 4.1 million new cases of sternal and rib fractures worldwide, accounting for about 191,000 years lived with disability. The absolute burden of these injuries is projected to keep increasing through 2030.",
+          ],
+        },
+        {
+          heading: "Pneumonia after rib fractures",
+          paragraphs: [
+            "Pneumonia is one of the most impactful complications of rib fractures. Pain limits breathing and coughing, which can lead to retained secretions, collapse of parts of the lung and bacterial growth.",
+            "In patients with severe thoracic trauma requiring mechanical ventilation, pneumonia may develop early (before 48 hours) as community-related, also called trauma-associated, pneumonia, or after day 4 as ventilator-associated pneumonia.",
+            "Pneumonia is also observed in hospitalised thoracic trauma patients who do not require mechanical ventilation, with varying incidence according to the different design of observational studies (4.3%–24.5%). In a large analysis of more than 17,000 patients with rib fractures, pneumonia (6%) was associated with a 3.5-fold higher odds of death. Older adults and people with chronic lung disease are especially at risk, even after one or two rib fractures.",
+          ],
+        },
+        {
+          heading: "The evidence gap",
+          paragraphs: [
+            "Randomised trials and a meta-analysis support prophylactic antibiotics only for chest trauma requiring a chest drain, a practice endorsed by guidelines. Many patients with rib fractures need neither a chest drain nor intubation, yet remain at risk of pneumonia.",
+            "No trial has studied prophylactic antibiotics in this broader population. Decisions to prescribe or withhold them are therefore driven by clinician preference, local practice or institutional protocols. A recent survey of emergency clinicians in Europe and the UK found substantial variation between countries.",
+          ],
+        },
+        {
+          heading: "Aims",
+          paragraphs: [
+            "The primary aim is to determine how often prophylactic antibiotics are used in adults with blunt thoracic trauma and radiologically confirmed rib fractures who do not require a chest drain. Secondary aims are to:",
+          ],
+          items: [
+            "Quantify variation in prescribing across countries, healthcare systems, hospital types and specialties, and the patient and injury characteristics associated with it.",
+            "Describe how antibiotics are used: timing, setting, duration, route, class and adverse events.",
+            "Describe outcomes: in-hospital pneumonia and mortality, intensive care admission, mechanical ventilation and length of stay.",
+            "Describe care pathways and specialties involved, including the use of protocols and prediction tools such as the STUMBL score or RibScore.",
+          ],
+        },
+        {
+          heading: "Steering committee",
+          paragraphs: [
+            "The study is overseen by a global, multidisciplinary steering committee spanning emergency medicine, anaesthesia and intensive care, physiotherapy, surgery and respiratory medicine. It also includes experts in antimicrobial stewardship and resistance, a clinical epidemiologist and a patient representative. An international advisory committee is being formed to support delivery across regions.",
+            "Members: Ilenia Mascherona and Santi Di Pietro (joint leads), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino and Stefano Perlini.",
+          ],
+        },
+        {
+          heading: "Towards a randomised trial",
+          paragraphs: [
+            "As an observational study, PATHOS cannot show whether prophylactic antibiotics prevent pneumonia. It will instead identify the patient groups and settings in which they are most often prescribed, providing the evidence needed to design a large placebo-controlled randomised trial.",
+          ],
+        },
       ],
     },
     healthcareProfessionals: {
       seo: {
-        title: "For Healthcare Professionals | Prophylactic Antibiotics Study",
+        title: "Join PATHOS | Information for Clinicians and Centres",
         description:
-          "Protocol, eligibility, data collection and authorship for clinicians and centres joining the international prophylactic antibiotics study.",
+          "How centres join PATHOS: eligibility and exclusion criteria, 30-day data collection in REDCap, local team roles, antibiotic classification and approvals.",
       },
       eyebrow: "Healthcare professionals",
       title: "Information for healthcare professionals",
-      lead: "Placeholder lead paragraph for clinicians and local leads.",
+      lead: "PATHOS is recruiting hospitals worldwide that manage adults with rib fractures. Each centre collects routine data on consecutive eligible patients over a 30-day window in 2027.",
       sections: [
-        { heading: "How to join", paragraphs: ["Placeholder paragraph."] },
-        { heading: "Eligibility criteria", paragraphs: ["Placeholder paragraph."] },
-        { heading: "Data collection", paragraphs: ["Placeholder paragraph."] },
+        {
+          heading: "Which centres can take part",
+          paragraphs: [
+            "Centres are recruited through existing trauma networks to represent countries from different continents, World Bank income levels and healthcare systems. In each country we aim to include different types of hospital, including at least one major trauma centre.",
+            "Centres must be able to collect demographics, medical history, imaging findings and antibiotic prescriptions for both emergency department and ward care. Electronic health records are preferred; paper or hybrid records are accepted if data completeness and quality can be ensured.",
+          ],
+        },
+        {
+          heading: "Local study team",
+          paragraphs: [],
+          items: [
+            "One local lead and up to three collaborators responsible for data collection and entry.",
+            "In selected centres, an independent data validator reviews case ascertainment for 10% of reported cases.",
+            "The local lead completes a centre survey on hospital setting, infrastructure and capacity.",
+            "A pilot phase in several centres will confirm feasibility; pilot data are not included in the final dataset.",
+          ],
+        },
+        {
+          heading: "Patient eligibility",
+          paragraphs: [
+            "Include all adults (18 years or over) attending the emergency department with one or more radiologically confirmed rib fractures who are either discharged home or admitted to any ward, including intensive care. Exclude patients with:",
+          ],
+          items: [
+            "Old or pathological rib fractures",
+            "Rib fractures caused by cardiopulmonary resuscitation",
+            "Rib fractures from penetrating trauma",
+            "More than 30% of required data points missing",
+          ],
+        },
+        {
+          heading: "Data collection",
+          paragraphs: [
+            "Each centre chooses one or more 30-day periods between 1 April and 31 December 2027 and includes all eligible patients. Patients are followed until discharge from the emergency department or, if admitted, up to day 30 of hospital stay or death.",
+            "Data come only from patient records and are entered into REDCap Cloud, hosted by Oxford University Hospitals, or recorded on paper forms and uploaded later. Patients are identified by a unique alphanumeric code. All data must be submitted within 30 days of the end of the centre's collection period.",
+            "Injuries are assessed with the best available imaging (CT, then x-ray, then ultrasound). Antibiotics given for other indications, such as open fractures or contaminated wounds, are recorded, and patients who need a chest drain are analysed separately.",
+          ],
+        },
+        {
+          heading: "Classifying antibiotic use",
+          paragraphs: [
+            "When no other indication is documented, antibiotics are presumed to be given for the chest injury and classified as prophylactic or therapeutic using the information available at the first dose. Treatment is considered therapeutic when pneumonia criteria are met:",
+          ],
+          items: [
+            "Radiological (at least one): new consolidation on chest x-ray, CT findings or lung ultrasound features consistent with pneumonia.",
+            "Clinical (at least two): fever ≥ 38 °C, productive cough with purulent sputum, worsening respiratory symptoms, crackles or rales.",
+            "Microbiological (at least one): positive respiratory or blood cultures.",
+          ],
+        },
+        {
+          heading: "Approvals and data access",
+          paragraphs: [
+            "The study does not change clinical care and uses routine records only, so a proportionate waived-consent approach is used in the UK following research ethics committee approval. Outside the UK, each local team obtains the approvals required by their hospital and national regulations before uploading data.",
+            "The study will be pre-registered on ClinicalTrials.gov and reported following the STROBE guidelines. Collaborators can access their own centre's data throughout the study, and all results will be published in open-access journals.",
+          ],
+        },
       ],
-      dataCollectionCta: "Go to data collection",
+      dataCollectionCta: "Go to REDCap",
     },
     patientsPublic: {
       seo: {
-        title: "For Patients & Public | Prophylactic Antibiotics Study",
+        title: "PATHOS for Patients | Broken Ribs and Antibiotics",
         description:
-          "Plain-language information for patients and the public about the prophylactic antibiotics study, what taking part means and how data is protected.",
+          "Plain-language information about PATHOS: why antibiotics after broken ribs are being studied, why your care does not change and how your data are protected.",
       },
       eyebrow: "Patients & public",
       title: "Information for patients and the public",
-      lead: "Placeholder lead paragraph written in plain language.",
+      lead: "Broken ribs after a chest injury are common and can lead to a chest infection (pneumonia). PATHOS looks at how doctors around the world decide whether to give antibiotics to prevent it.",
       sections: [
-        { heading: "What is this study about?", paragraphs: ["Placeholder paragraph."] },
-        { heading: "What does it mean for me?", paragraphs: ["Placeholder paragraph."] },
-        { heading: "How is my data protected?", paragraphs: ["Placeholder paragraph."] },
+        {
+          heading: "What is this study about?",
+          paragraphs: [
+            "When ribs are broken, pain can make it hard to breathe deeply and cough. This can let mucus build up in the lungs and lead to pneumonia, especially in older people and those with lung conditions.",
+            "Some doctors give antibiotics early to try to prevent pneumonia, while others do not. For patients who do not need a chest tube, there is currently no research showing which approach is best. PATHOS will collect information on what doctors do today in hospitals around the world.",
+          ],
+        },
+        {
+          heading: "Will taking part change my care?",
+          paragraphs: [
+            "No. PATHOS is an observational study: your doctors will treat you exactly as they normally would. The research team does not take part in your care and will not contact you during or after your hospital stay. There is no clinical risk to you.",
+          ],
+        },
+        {
+          heading: "What information is collected?",
+          paragraphs: [
+            "Trained members of the hospital team collect a limited set of information from your medical records, such as your age, medical history, injuries, any antibiotics given and how you recovered in hospital.",
+          ],
+          items: [
+            "Information that could identify you is only seen by the local hospital team.",
+            "Each patient is given a unique code instead of their name.",
+            "Data are anonymised when uploaded to a secure research database (REDCap).",
+            "Only named researchers can access the combined dataset.",
+          ],
+        },
+        {
+          heading: "Do I need to give consent?",
+          paragraphs: [
+            "Because the study only uses information already recorded in routine care and does not change treatment, in the UK a research ethics committee can approve its use without asking each patient individually. This helps make sure all types of patients are represented. In other countries, each hospital follows its own local rules and approvals.",
+          ],
+        },
+        {
+          heading: "Patient involvement",
+          paragraphs: [
+            "A patient representative from the PPI Rib Fracture Group in Swansea sits on the study steering committee and has helped design and write the study. Patients will stay involved in running the study, interpreting the findings and sharing the results.",
+          ],
+        },
+        {
+          heading: "What happens with the results?",
+          paragraphs: [
+            "The results will be published in open-access journals, free for anyone to read. They will help plan a future clinical trial to find out whether antibiotics really help people with broken ribs.",
+          ],
+        },
       ],
     },
     studyProgress: {
       seo: {
-        title: "Study Progress | Prophylactic Antibiotics Study",
+        title: "PATHOS Study Progress | Timeline and Recruitment",
         description:
-          "Live recruitment figures of the prophylactic antibiotics study: participating centres, countries and patients enrolled against target.",
+          "PATHOS timeline and recruitment: pre-registration, pilot phase and data collection from 1 April to 31 December 2027, targeting 150 centres and 3,000 patients.",
       },
       eyebrow: "Progress",
       title: "Study progress",
-      lead: "Placeholder lead paragraph about recruitment status.",
-      sections: [{ heading: "Timeline", paragraphs: ["Placeholder paragraph."] }],
+      lead: "PATHOS has not started recruiting yet. Data collection will take place between 1 April and 31 December 2027.",
+      sections: [
+        {
+          heading: "Timeline",
+          paragraphs: [],
+          items: [
+            "Protocol development by the international steering committee",
+            "Pre-registration on ClinicalTrials.gov",
+            "Pilot study in several centres worldwide to confirm feasibility",
+            "Data collection: one or more 30-day periods per centre between 1 April and 31 December 2027",
+            "Data submission within 30 days of the end of each centre's period",
+            "Analysis and open-access publication of the results",
+          ],
+        },
+        {
+          heading: "Target sample",
+          paragraphs: [
+            "We expect around 20 patients per centre across 150 centres, for a total of about 3,000 patients. Assuming that 20% receive prophylactic antibiotics, this sample estimates that proportion with a 95% confidence interval margin of error of ±1.43 percentage points.",
+            "Centres will be grouped by the Human Development Index of their country to compare antibiotic use across settings.",
+          ],
+        },
+      ],
       metricsHeading: "Recruitment at a glance",
       lastUpdated: "Last updated",
       ofTarget: "of target",
       metrics: {
         centres: "Participating centres",
-        countries: "Countries",
         patients: "Patients enrolled",
       },
     },
   },
   notFound: {
     seo: {
-      title: "Page not found | Prophylactic Antibiotics Study",
+      title: "Page not found | PATHOS Study",
       description: "The page you are looking for does not exist or has been moved.",
     },
     title: "Page not found",

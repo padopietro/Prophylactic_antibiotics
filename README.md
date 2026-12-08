@@ -51,9 +51,12 @@ public/            Static files (favicon, manifest, images, logos)
 2. **Links, contacts, sponsors**: edit `app/config/site.ts`. Links set to `"#"` are shown as
    "Coming soon" and are not clickable.
 3. **Recruitment figures**: edit `app/config/study.ts`.
-4. **Images / logos**: put them in `public/` and reference them from the config
-   (e.g. `logo: "/logos/university.svg"`).
-5. **Social preview image**: add a 1200×630 `public/og-image.png` and set `SITE.ogImage`.
+4. **Study logo**: the emblem lives in `public/logo-mark.png` and is referenced by `SITE.logo`
+   (`app/config/site.ts`). It is shown in the home banner, header and footer; replace the file
+   (an SVG is ideal) to update it everywhere.
+5. **Institution logos**: put them in `public/logos/` and add `logo: "/logos/name.svg"` to the
+   entry in `INSTITUTIONS`.
+6. **Social preview image**: add a 1200×630 `public/og-image.png` and set `SITE.ogImage`.
 
 ### Adding a language
 

@@ -1,55 +1,75 @@
-import { DecorativeGlow } from "~/components/page/PageHero";
+import { HeroLogo } from "~/components/layout/Logo";
 import { ButtonLink } from "~/components/ui/ButtonLink";
 import { Container } from "~/components/ui/Container";
 import { getPagePath } from "~/config/pages";
-import { EXTERNAL_LINKS } from "~/config/site";
 import { STUDY } from "~/config/study";
 import { useI18n } from "~/i18n";
-import { formatNumber } from "~/lib/format";
+
+import { AcronymName } from "./AcronymName";
 
 export function HomeHero() {
-  const { t, locale, localize } = useI18n();
+  const { t, localize } = useI18n();
   const { hero } = t.pages.home;
 
   return (
-    <div className="relative overflow-hidden border-b border-border">
-      <DecorativeGlow />
-      <GridPattern />
-      <Container className="relative py-20 sm:py-28 lg:py-32">
-        <p className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-brand-50 px-3 py-1 text-sm font-medium text-brand-800 dark:border-brand-700 dark:bg-brand-900/50 dark:text-brand-100">
-          <span className="size-1.5 rounded-full bg-brand-500" aria-hidden="true" />
-          {hero.eyebrow}
-        </p>
-        <h1 className="mt-6 max-w-4xl text-4xl font-bold tracking-tight text-balance sm:text-6xl">{hero.title}</h1>
-        <p className="mt-6 max-w-2xl text-lg text-pretty text-fg-muted sm:text-xl">{hero.lead}</p>
+    <>
+      {/* Title banner: logo slot + acronym, in the spirit of a study "masthead". */}
+      <div className="relative overflow-hidden bg-gradient-to-br from-brand-700 via-brand-800 to-brand-900 text-white">
+        <BannerPattern />
+        <Container className="relative grid items-center gap-10 py-14 sm:py-20 md:grid-cols-[auto_1fr] md:gap-14">
+          <HeroLogo className="mx-auto w-40 sm:w-52 md:mx-0 lg:w-60" />
 
-        <div className="mt-10 flex flex-wrap gap-3">
-          <ButtonLink href={EXTERNAL_LINKS.publication}>{hero.primaryCta}</ButtonLink>
-          <ButtonLink href={localize(getPagePath("about"))} variant="secondary">
-            {hero.secondaryCta}
-          </ButtonLink>
-        </div>
+          <div className="text-center md:text-left">
+            <p className="text-sm font-semibold tracking-[0.2em] text-brand-200 uppercase">{hero.eyebrow}</p>
+            <h1 className="mt-4">
+              <span className="block text-6xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl">
+                {STUDY.acronym}
+              </span>
+              <span className="mt-4 block text-xl font-light text-balance text-brand-100 sm:text-2xl lg:text-3xl">
+                <AcronymName expansion={STUDY.expansion} />
+              </span>
+            </h1>
+            <div className="mx-auto mt-8 h-1 w-24 rounded-full bg-brand-300 md:mx-0" aria-hidden="true" />
+          </div>
+        </Container>
+      </div>
 
-        <dl className="mt-16 grid max-w-3xl grid-cols-3 gap-6 border-t border-border pt-8">
-          {STUDY.metrics.map((metric) => (
-            <div key={metric.id}>
-              <dt className="text-sm text-fg-muted">{t.pages.studyProgress.metrics[metric.id]}</dt>
-              <dd className="mt-1 text-2xl font-semibold tracking-tight tabular-nums sm:text-3xl">
-                {formatNumber(metric.current, locale)}
-              </dd>
+      {/* Introduction */}
+      <div className="border-b border-border">
+        <Container className="py-14 sm:py-20">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">{hero.title}</p>
+            <p className="mt-6 text-lg text-pretty text-fg-muted">{hero.lead}</p>
+
+            <div className="mt-10 flex flex-wrap justify-center gap-3">
+              <ButtonLink href={localize(getPagePath("healthcareProfessionals"))}>{hero.primaryCta}</ButtonLink>
+              <ButtonLink href={localize(getPagePath("about"))} variant="secondary">
+                {hero.secondaryCta}
+              </ButtonLink>
             </div>
-          ))}
-        </dl>
-      </Container>
-    </div>
+          </div>
+
+          <dl className="mx-auto mt-14 grid max-w-3xl grid-cols-3 gap-6 border-t border-border pt-8 text-center">
+            {hero.facts.map((fact) => (
+              <div key={fact.label} className="flex flex-col-reverse">
+                <dt className="mt-1 text-sm text-fg-muted">{fact.label}</dt>
+                <dd className="text-2xl font-semibold tracking-tight text-brand-700 tabular-nums sm:text-3xl dark:text-brand-300">
+                  {fact.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Container>
+      </div>
+    </>
   );
 }
 
-function GridPattern() {
+function BannerPattern() {
   return (
     <svg
       aria-hidden="true"
-      className="absolute inset-0 size-full [mask-image:radial-gradient(70%_60%_at_70%_20%,white,transparent)] stroke-border/60"
+      className="absolute inset-0 size-full [mask-image:radial-gradient(80%_80%_at_80%_10%,white,transparent)] stroke-white/10"
     >
       <defs>
         <pattern id="hero-grid" width="48" height="48" patternUnits="userSpaceOnUse">

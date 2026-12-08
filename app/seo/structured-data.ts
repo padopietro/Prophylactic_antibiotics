@@ -1,4 +1,4 @@
-import { SITE, SPONSORS } from "~/config/site";
+import { SITE } from "~/config/site";
 import { STUDY } from "~/config/study";
 import { type Locale, getDictionary } from "~/i18n";
 import { absoluteUrl } from "~/lib/url";
@@ -47,13 +47,14 @@ export function medicalStudySchema(locale: Locale): JsonLd {
     "@context": "https://schema.org",
     "@type": "MedicalObservationalStudy",
     "@id": ids.study,
-    name: SITE.name,
+    name: pages.home.hero.title,
+    alternateName: STUDY.acronym,
     description: pages.home.seo.description,
     url: absoluteUrl("/"),
     status: `https://schema.org/${STUDY.status}`,
-    healthCondition: { "@type": "MedicalCondition", name: STUDY.healthCondition },
+    healthCondition: STUDY.healthConditions.map((name) => ({ "@type": "MedicalCondition", name })),
     studySubject: { "@type": "MedicalEntity", name: STUDY.studySubject },
-    sponsor: SPONSORS.map((sponsor) => ({ "@type": "Organization", name: sponsor.name })),
+    sponsor: { "@type": "Organization", name: STUDY.sponsor },
   };
 }
 

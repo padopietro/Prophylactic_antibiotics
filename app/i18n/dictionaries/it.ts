@@ -1,8 +1,7 @@
 import type { Dictionary } from "../types";
 
 /**
- * Italiano.
- * TODO(content): tutti i testi segnaposto verranno sostituiti con i testi definitivi.
+ * Italiano. Contenuti basati sul protocollo dello studio PATHOS.
  */
 export const it: Dictionary = {
   common: {
@@ -26,7 +25,8 @@ export const it: Dictionary = {
     studyProgress: "Avanzamento",
   },
   footer: {
-    tagline: "Uno studio collaborativo internazionale sulla profilassi antibiotica. Testo segnaposto da sostituire.",
+    tagline:
+      "PATHOS – Prophylactic Antibiotics in THOracic trauma, studio osservazionale internazionale sull'uso degli antibiotici negli adulti con fratture costali.",
     contactHeading: "Contatti",
     navigationHeading: "Esplora",
     followHeading: "Seguici",
@@ -35,137 +35,307 @@ export const it: Dictionary = {
   pages: {
     home: {
       seo: {
-        title: "Studio sulla Profilassi Antibiotica | Ricerca internazionale",
+        title: "Studio PATHOS | Profilassi antibiotica nelle fratture costali",
         description:
-          "Uno studio internazionale sulla profilassi antibiotica: disegno dello studio, risorse per professionisti sanitari, informazioni per i pazienti e avanzamento.",
+          "PATHOS è uno studio osservazionale internazionale sull'uso della profilassi antibiotica negli adulti con fratture costali da trauma toracico chiuso, in 150 centri.",
       },
       hero: {
-        eyebrow: "Studio collaborativo internazionale",
-        title: "Migliorare l'uso della profilassi antibiotica nel mondo",
-        lead: "Sintesi segnaposto dello studio: obiettivo, popolazione e rilevanza. Questo testo verrà sostituito con quello definitivo.",
-        primaryCta: "Leggi la pubblicazione",
+        eyebrow: "Studio osservazionale internazionale · Raccolta dati 2027",
+        title: "Profilassi antibiotica nel trauma toracico chiuso e nelle fratture costali",
+        lead: "La polmonite è una delle complicanze più gravi delle fratture costali, ma non esistono prove sull'utilità degli antibiotici preventivi nei pazienti che non necessitano di drenaggio toracico. PATHOS descriverà come vengono usati gli antibiotici per questi pazienti nel mondo.",
+        primaryCta: "Partecipa come centro",
         secondaryCta: "Lo studio",
+        facts: [
+          { value: "150", label: "Centri previsti" },
+          { value: "3.000", label: "Pazienti previsti" },
+          { value: "30 giorni", label: "Finestra di raccolta dati" },
+        ],
       },
-      audiences: {
-        heading: "Trova le informazioni per te",
+      quickLinks: {
+        heading: "Esplora PATHOS",
+        originalStudies: {
+          title: "Documenti originali dello studio",
+          description: "Protocollo, schede di raccolta dati e documenti di supporto.",
+        },
+        readPaper: {
+          title: "Leggi l'articolo",
+          description: "Protocollo e risultati pubblicati, liberamente accessibili su riviste open access.",
+        },
         healthcareProfessionals: {
           title: "Per i professionisti sanitari",
-          description: "Protocollo, criteri di eleggibilità, raccolta dati e come aderire come centro.",
-          cta: "Informazioni per i clinici",
+          description: "Eleggibilità, raccolta dati con REDCap e come aderire come centro.",
         },
         patientsPublic: {
           title: "Per pazienti e cittadini",
-          description: "Di cosa tratta lo studio, cosa significa per i pazienti e come vengono protetti i dati.",
-          cta: "Informazioni per i pazienti",
+          description: "Di cosa tratta lo studio e come vengono protette le informazioni.",
+        },
+        translations: {
+          title: "Traduzioni",
+          description: "Materiali dello studio in altre lingue.",
         },
       },
       design: {
         heading: "Disegno dello studio",
-        intro: "Introduzione segnaposto alla metodologia dello studio.",
+        intro:
+          "Uno studio di coorte prospettico, internazionale e multicentrico su adulti con fratture costali confermate radiologicamente da trauma toracico chiuso.",
         steps: [
-          { title: "Centri eleggibili", description: "Segnaposto: quali ospedali possono partecipare." },
-          { title: "Criteri di inclusione", description: "Segnaposto: quali pazienti vengono inclusi." },
-          { title: "Follow-up", description: "Segnaposto: durata e modalità del follow-up." },
-          { title: "Authorship collaborativa", description: "Segnaposto: come vengono riconosciuti i collaboratori." },
+          {
+            title: "Centri in tutto il mondo",
+            description:
+              "Ospedali reclutati attraverso le reti traumatologiche esistenti, in diversi continenti, livelli di reddito e sistemi sanitari, con almeno un trauma center maggiore per paese.",
+          },
+          {
+            title: "Pazienti eleggibili",
+            description:
+              "Adulti (dai 18 anni) che accedono al pronto soccorso con una o più fratture costali confermate radiologicamente, sia dimessi sia ricoverati.",
+          },
+          {
+            title: "Raccolta dati di 30 giorni",
+            description:
+              "Ogni centro include tutti i pazienti eleggibili in una finestra di 30 giorni tra aprile e dicembre 2027, con follow-up fino alla dimissione, al 30° giorno di ricovero o al decesso.",
+          },
+          {
+            title: "Team locali",
+            description:
+              "Un referente locale e fino a tre collaboratori per centro inseriscono i dati in REDCap; nei centri selezionati validatori indipendenti controllano il 10% dei casi.",
+          },
         ],
       },
-      resources: {
-        heading: "Risorse dello studio",
-        protocol: {
-          title: "Protocollo",
-          description: "Protocollo completo e documenti di supporto.",
-          cta: "Vedi il protocollo",
-        },
-        publication: {
-          title: "Pubblicazione",
-          description: "Risultati dello studio sottoposti a revisione paritaria.",
-          cta: "Leggi l'articolo",
-        },
-        translations: {
-          title: "Traduzioni",
-          description: "Materiali dello studio disponibili in più lingue.",
-          cta: "Sfoglia le traduzioni",
-        },
-      },
       quote: {
-        text: "Citazione segnaposto sull'impatto dello studio e sulla forza della collaborazione globale.",
-        author: "Nome Cognome",
-        role: "Chief Investigator",
+        text: "PATHOS fornirà dati di base importanti sulla diffusione e sulla variabilità della profilassi antibiotica in questa popolazione, a supporto del disegno di un futuro studio randomizzato controllato.",
+        author: "Comitato direttivo PATHOS",
+        role: "Protocollo dello studio",
       },
-      sponsors: {
-        heading: "Con il supporto di",
-        intro: "Lo studio è reso possibile dalle seguenti organizzazioni.",
+      institutions: {
+        heading: "Istituzioni del comitato direttivo",
+        intro:
+          "PATHOS è promosso da Oxford University Hospitals NHS Foundation Trust e guidato da un comitato direttivo multidisciplinare di queste istituzioni.",
       },
     },
     about: {
       seo: {
-        title: "Lo Studio | Studio sulla Profilassi Antibiotica",
+        title: "Lo studio PATHOS | Antibiotici e fratture costali",
         description:
-          "Contesto, obiettivi e comitato direttivo dello studio internazionale sulla profilassi antibiotica. Scopri perché lo studio è importante e chi lo guida.",
+          "Perché serve PATHOS: il trauma toracico chiuso, la polmonite dopo fratture costali, la mancanza di prove sulla profilassi antibiotica, obiettivi e comitato.",
       },
       eyebrow: "Lo studio",
-      title: "Informazioni sullo studio",
-      lead: "Paragrafo introduttivo segnaposto sul contesto dello studio.",
+      title: "Perché serve PATHOS",
+      lead: "PATHOS (Prophylactic Antibiotics in THOracic trauma – observational Study) è uno studio di coorte prospettico internazionale che descriverà l'uso degli antibiotici e gli esiti clinici negli adulti con fratture costali da trauma toracico chiuso.",
       sections: [
-        { heading: "Contesto", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Obiettivi", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Comitato direttivo", paragraphs: ["Paragrafo segnaposto."] },
+        {
+          heading: "Un problema globale",
+          paragraphs: [
+            "Il trauma toracico chiuso rappresenta oltre il 15% di tutti i ricoveri per trauma dai pronto soccorso nel mondo ed è un predittore indipendente di mortalità. Le fratture costali sono la lesione più frequente associata al trauma toracico chiuso.",
+            "Il Global Burden of Disease Study 2019 ha stimato 4,1 milioni di nuovi casi di fratture sternali e costali nel mondo, pari a circa 191.000 anni vissuti con disabilità. Si prevede che il carico complessivo di queste lesioni continui ad aumentare fino al 2030.",
+          ],
+        },
+        {
+          heading: "La polmonite dopo le fratture costali",
+          paragraphs: [
+            "La polmonite è una delle complicanze più rilevanti delle fratture costali. Il dolore limita il respiro e la tosse, favorendo il ristagno di secrezioni, il collasso di parti del polmone e la proliferazione batterica.",
+            "Nei pazienti con trauma toracico grave che richiedono ventilazione meccanica, la polmonite può svilupparsi precocemente (entro 48 ore), come polmonite comunitaria (detta anche associata al trauma), oppure dopo il quarto giorno come polmonite associata alla ventilazione.",
+            "La polmonite si osserva anche nei pazienti ricoverati per trauma toracico che non necessitano di ventilazione meccanica, con un'incidenza variabile a seconda del disegno dei diversi studi osservazionali (4,3%–24,5%). In un'ampia analisi su oltre 17.000 pazienti con fratture costali, la polmonite (6%) era associata a un rischio di morte 3,5 volte maggiore. Anziani e persone con malattie polmonari croniche sono particolarmente a rischio, anche dopo una o due fratture costali.",
+          ],
+        },
+        {
+          heading: "La mancanza di prove",
+          paragraphs: [
+            "Studi randomizzati e una meta-analisi supportano la profilassi antibiotica solo nel trauma toracico che richiede un drenaggio toracico, pratica raccomandata dalle linee guida. Molti pazienti con fratture costali non necessitano né di drenaggio né di intubazione, ma restano a rischio di polmonite.",
+            "Nessuno studio ha valutato la profilassi antibiotica in questa popolazione più ampia. La scelta di prescrivere o meno gli antibiotici dipende quindi dalle preferenze del clinico, dalla pratica locale o dai protocolli dell'ospedale. Una recente indagine tra i medici di emergenza in Europa e nel Regno Unito ha mostrato una notevole variabilità tra paesi.",
+          ],
+        },
+        {
+          heading: "Obiettivi",
+          paragraphs: [
+            "L'obiettivo primario è determinare quanto spesso viene usata la profilassi antibiotica negli adulti con trauma toracico chiuso e fratture costali confermate radiologicamente che non richiedono drenaggio toracico. Gli obiettivi secondari sono:",
+          ],
+          items: [
+            "Quantificare la variabilità delle prescrizioni tra paesi, sistemi sanitari, tipi di ospedale e specialità, e le caratteristiche del paziente e della lesione a essa associate.",
+            "Descrivere come vengono usati gli antibiotici: tempistica, contesto, durata, via di somministrazione, classe ed eventi avversi.",
+            "Descrivere gli esiti: polmonite e mortalità intraospedaliere, ricovero in terapia intensiva, ventilazione meccanica e durata della degenza.",
+            "Descrivere i percorsi di cura e le specialità coinvolte, compreso l'uso di protocolli e strumenti predittivi come lo STUMBL score o il RibScore.",
+          ],
+        },
+        {
+          heading: "Comitato direttivo",
+          paragraphs: [
+            "Lo studio è guidato da un comitato direttivo internazionale e multidisciplinare che comprende medicina d'urgenza, anestesia e terapia intensiva, fisioterapia, chirurgia e pneumologia. Ne fanno parte anche esperti di antimicrobial stewardship e antibiotico-resistenza, un epidemiologo clinico e un rappresentante dei pazienti. È in costituzione un comitato consultivo internazionale per supportare lo studio nelle diverse regioni.",
+            "Membri: Ilenia Mascherona e Santi Di Pietro (responsabili congiunti), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino e Stefano Perlini.",
+          ],
+        },
+        {
+          heading: "Verso uno studio randomizzato",
+          paragraphs: [
+            "Essendo uno studio osservazionale, PATHOS non può dimostrare se la profilassi antibiotica prevenga la polmonite. Identificherà però i gruppi di pazienti e i contesti in cui viene prescritta più spesso, fornendo le basi per progettare un ampio studio randomizzato controllato con placebo.",
+          ],
+        },
       ],
     },
     healthcareProfessionals: {
       seo: {
-        title: "Professionisti Sanitari | Studio sulla Profilassi Antibiotica",
+        title: "Aderisci a PATHOS | Informazioni per clinici e centri",
         description:
-          "Protocollo, eleggibilità, raccolta dati e authorship per i clinici e i centri che aderiscono allo studio internazionale sulla profilassi antibiotica.",
+          "Come aderire a PATHOS: criteri di inclusione ed esclusione, raccolta dati di 30 giorni in REDCap, ruoli del team locale, classificazione degli antibiotici.",
       },
       eyebrow: "Professionisti sanitari",
       title: "Informazioni per i professionisti sanitari",
-      lead: "Paragrafo introduttivo segnaposto per clinici e referenti locali.",
+      lead: "PATHOS cerca ospedali in tutto il mondo che gestiscono adulti con fratture costali. Ogni centro raccoglie dati di routine su pazienti eleggibili consecutivi in una finestra di 30 giorni nel 2027.",
       sections: [
-        { heading: "Come aderire", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Criteri di eleggibilità", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Raccolta dati", paragraphs: ["Paragrafo segnaposto."] },
+        {
+          heading: "Quali centri possono partecipare",
+          paragraphs: [
+            "I centri sono reclutati attraverso le reti traumatologiche esistenti per rappresentare paesi di diversi continenti, livelli di reddito secondo la Banca Mondiale e sistemi sanitari. In ogni paese puntiamo a includere diverse tipologie di ospedale, con almeno un trauma center maggiore.",
+            "I centri devono poter raccogliere dati demografici, anamnesi, reperti di imaging e prescrizioni antibiotiche sia in pronto soccorso sia in reparto. È preferibile la cartella clinica elettronica; sono ammesse cartelle cartacee o miste se completezza e qualità dei dati sono garantite.",
+          ],
+        },
+        {
+          heading: "Il team locale",
+          paragraphs: [],
+          items: [
+            "Un referente locale e fino a tre collaboratori responsabili della raccolta e dell'inserimento dei dati.",
+            "Nei centri selezionati, un validatore indipendente verifica l'identificazione dei casi per il 10% dei pazienti segnalati.",
+            "Il referente locale compila un questionario sul centro: contesto ospedaliero, infrastrutture e capacità.",
+            "Una fase pilota in alcuni centri confermerà la fattibilità; i dati del pilota non entrano nel dataset finale.",
+          ],
+        },
+        {
+          heading: "Eleggibilità dei pazienti",
+          paragraphs: [
+            "Includere tutti gli adulti (dai 18 anni) che accedono al pronto soccorso con una o più fratture costali confermate radiologicamente, sia dimessi a domicilio sia ricoverati in qualsiasi reparto, terapia intensiva compresa. Escludere i pazienti con:",
+          ],
+          items: [
+            "Fratture costali pregresse o patologiche",
+            "Fratture costali da rianimazione cardiopolmonare",
+            "Fratture costali da trauma penetrante",
+            "Oltre il 30% dei dati richiesti mancanti",
+          ],
+        },
+        {
+          heading: "Raccolta dati",
+          paragraphs: [
+            "Ogni centro sceglie uno o più periodi di 30 giorni tra il 1° aprile e il 31 dicembre 2027 e include tutti i pazienti eleggibili. I pazienti sono seguiti fino alla dimissione dal pronto soccorso oppure, se ricoverati, fino al 30° giorno di degenza o al decesso.",
+            "I dati provengono solo dalle cartelle cliniche e sono inseriti in REDCap Cloud, ospitato da Oxford University Hospitals, oppure registrati su schede cartacee e caricati in seguito. Ogni paziente è identificato da un codice alfanumerico univoco. Tutti i dati vanno inviati entro 30 giorni dalla fine del periodo di raccolta del centro.",
+            "Le lesioni sono valutate con il miglior imaging disponibile (TC, poi radiografia, poi ecografia). Gli antibiotici dati per altre indicazioni, come fratture esposte o ferite contaminate, vengono registrati, e i pazienti che necessitano di drenaggio toracico sono analizzati separatamente.",
+          ],
+        },
+        {
+          heading: "Classificazione della terapia antibiotica",
+          paragraphs: [
+            "Se non è documentata un'altra indicazione, l'antibiotico si considera somministrato per il trauma toracico e viene classificato come profilattico o terapeutico in base alle informazioni disponibili alla prima dose. È considerato terapeutico se sono soddisfatti i criteri di polmonite:",
+          ],
+          items: [
+            "Radiologici (almeno uno): nuovo addensamento alla radiografia del torace, reperti TC o ecografici compatibili con polmonite.",
+            "Clinici (almeno due): febbre ≥ 38 °C, tosse produttiva con espettorato purulento, peggioramento dei sintomi respiratori, crepitii o rantoli.",
+            "Microbiologici (almeno uno): colture respiratorie o emocolture positive.",
+          ],
+        },
+        {
+          heading: "Autorizzazioni e accesso ai dati",
+          paragraphs: [
+            "Lo studio non modifica le cure e usa solo dati di routine, quindi nel Regno Unito si adotta un approccio proporzionato con esenzione dal consenso, previa approvazione del comitato etico. Fuori dal Regno Unito ogni team locale ottiene le autorizzazioni richieste dall'ospedale e dalle norme nazionali prima di caricare i dati.",
+            "Lo studio sarà pre-registrato su ClinicalTrials.gov e riportato secondo le linee guida STROBE. I collaboratori possono accedere ai dati del proprio centro per tutta la durata dello studio, e tutti i risultati saranno pubblicati su riviste open access.",
+          ],
+        },
       ],
-      dataCollectionCta: "Vai alla raccolta dati",
+      dataCollectionCta: "Vai a REDCap",
     },
     patientsPublic: {
       seo: {
-        title: "Pazienti e Cittadini | Studio sulla Profilassi Antibiotica",
+        title: "PATHOS per i pazienti | Costole rotte e antibiotici",
         description:
-          "Informazioni in linguaggio semplice per pazienti e cittadini sullo studio sulla profilassi antibiotica, sulla partecipazione e sulla protezione dei dati.",
+          "Informazioni semplici su PATHOS: perché si studiano gli antibiotici dopo la frattura delle costole, perché le tue cure non cambiano e come sono protetti i dati.",
       },
       eyebrow: "Pazienti e cittadini",
       title: "Informazioni per pazienti e cittadini",
-      lead: "Paragrafo introduttivo segnaposto in linguaggio semplice.",
+      lead: "Le costole rotte dopo un trauma al torace sono frequenti e possono causare un'infezione polmonare (polmonite). PATHOS studia come i medici nel mondo decidono se dare antibiotici per prevenirla.",
       sections: [
-        { heading: "Di cosa tratta lo studio?", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Cosa significa per me?", paragraphs: ["Paragrafo segnaposto."] },
-        { heading: "Come vengono protetti i miei dati?", paragraphs: ["Paragrafo segnaposto."] },
+        {
+          heading: "Di cosa tratta lo studio?",
+          paragraphs: [
+            "Quando le costole sono rotte, il dolore può rendere difficile respirare a fondo e tossire. Il muco può così accumularsi nei polmoni e portare a una polmonite, soprattutto negli anziani e in chi ha malattie polmonari.",
+            "Alcuni medici danno subito antibiotici per cercare di prevenire la polmonite, altri no. Per i pazienti che non hanno bisogno di un drenaggio toracico non esistono ancora ricerche che dicano quale scelta sia migliore. PATHOS raccoglierà informazioni su cosa fanno oggi i medici negli ospedali di tutto il mondo.",
+          ],
+        },
+        {
+          heading: "Partecipare cambia le mie cure?",
+          paragraphs: [
+            "No. PATHOS è uno studio osservazionale: i medici ti cureranno esattamente come farebbero normalmente. Il gruppo di ricerca non partecipa alle tue cure e non ti contatterà né durante né dopo il ricovero. Non ci sono rischi clinici per te.",
+          ],
+        },
+        {
+          heading: "Quali informazioni vengono raccolte?",
+          paragraphs: [
+            "Personale formato dell'ospedale raccoglie un numero limitato di informazioni dalla tua cartella clinica, come età, storia clinica, lesioni, eventuali antibiotici ricevuti e decorso in ospedale.",
+          ],
+          items: [
+            "Le informazioni che potrebbero identificarti sono visibili solo al team dell'ospedale.",
+            "A ogni paziente viene assegnato un codice al posto del nome.",
+            "I dati vengono resi anonimi quando sono caricati in un database di ricerca sicuro (REDCap).",
+            "Solo ricercatori autorizzati possono accedere all'insieme dei dati.",
+          ],
+        },
+        {
+          heading: "Devo dare il consenso?",
+          paragraphs: [
+            "Poiché lo studio usa solo informazioni già registrate durante le cure e non modifica i trattamenti, nel Regno Unito un comitato etico può autorizzarne l'uso senza chiedere il consenso a ogni singolo paziente. Questo aiuta a rappresentare tutti i tipi di pazienti. Negli altri paesi ogni ospedale segue le proprie regole e autorizzazioni locali.",
+          ],
+        },
+        {
+          heading: "Il coinvolgimento dei pazienti",
+          paragraphs: [
+            "Un rappresentante dei pazienti del PPI Rib Fracture Group di Swansea fa parte del comitato direttivo e ha contribuito a progettare e scrivere lo studio. I pazienti resteranno coinvolti nella conduzione dello studio, nell'interpretazione dei risultati e nella loro diffusione.",
+          ],
+        },
+        {
+          heading: "Cosa succede con i risultati?",
+          paragraphs: [
+            "I risultati saranno pubblicati su riviste open access, leggibili gratuitamente da chiunque. Serviranno a pianificare un futuro studio clinico per capire se gli antibiotici aiutano davvero le persone con costole rotte.",
+          ],
+        },
       ],
     },
     studyProgress: {
       seo: {
-        title: "Avanzamento | Studio sulla Profilassi Antibiotica",
+        title: "Avanzamento dello studio PATHOS | Tempi e reclutamento",
         description:
-          "Dati di reclutamento aggiornati dello studio sulla profilassi antibiotica: centri partecipanti, paesi e pazienti arruolati rispetto all'obiettivo.",
+          "Tempi e reclutamento di PATHOS: pre-registrazione, fase pilota e raccolta dati dal 1° aprile al 31 dicembre 2027, con l'obiettivo di 150 centri e 3.000 pazienti.",
       },
       eyebrow: "Avanzamento",
       title: "Avanzamento dello studio",
-      lead: "Paragrafo introduttivo segnaposto sullo stato del reclutamento.",
-      sections: [{ heading: "Cronologia", paragraphs: ["Paragrafo segnaposto."] }],
+      lead: "PATHOS non ha ancora iniziato il reclutamento. La raccolta dati si svolgerà tra il 1° aprile e il 31 dicembre 2027.",
+      sections: [
+        {
+          heading: "Cronologia",
+          paragraphs: [],
+          items: [
+            "Sviluppo del protocollo da parte del comitato direttivo internazionale",
+            "Pre-registrazione su ClinicalTrials.gov",
+            "Studio pilota in alcuni centri nel mondo per confermare la fattibilità",
+            "Raccolta dati: uno o più periodi di 30 giorni per centro tra il 1° aprile e il 31 dicembre 2027",
+            "Invio dei dati entro 30 giorni dalla fine del periodo di ogni centro",
+            "Analisi e pubblicazione open access dei risultati",
+          ],
+        },
+        {
+          heading: "Campione previsto",
+          paragraphs: [
+            "Prevediamo circa 20 pazienti per centro in 150 centri, per un totale di circa 3.000 pazienti. Ipotizzando che il 20% riceva la profilassi antibiotica, questo campione permette di stimare tale proporzione con un margine di errore dell'intervallo di confidenza al 95% di ±1,43 punti percentuali.",
+            "I centri saranno raggruppati in base all'Indice di Sviluppo Umano del proprio paese per confrontare l'uso degli antibiotici nei diversi contesti.",
+          ],
+        },
+      ],
       metricsHeading: "Il reclutamento in sintesi",
       lastUpdated: "Ultimo aggiornamento",
       ofTarget: "dell'obiettivo",
       metrics: {
         centres: "Centri partecipanti",
-        countries: "Paesi",
         patients: "Pazienti arruolati",
       },
     },
   },
   notFound: {
     seo: {
-      title: "Pagina non trovata | Studio sulla Profilassi Antibiotica",
+      title: "Pagina non trovata | Studio PATHOS",
       description: "La pagina che stai cercando non esiste o è stata spostata.",
     },
     title: "Pagina non trovata",
