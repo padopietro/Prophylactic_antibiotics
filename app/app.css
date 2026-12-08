@@ -6,22 +6,22 @@
 /* ---------- Design tokens ---------- */
 
 :root {
-  --surface: oklch(0.99 0.004 200);
-  --surface-muted: oklch(0.965 0.01 200);
+  --surface: oklch(0.995 0.002 240);
+  --surface-muted: oklch(0.97 0.012 235);
   --surface-raised: oklch(1 0 0);
-  --fg: oklch(0.22 0.03 230);
-  --fg-muted: oklch(0.46 0.03 230);
-  --border: oklch(0.9 0.015 210);
+  --fg: oklch(0.25 0.06 255);
+  --fg-muted: oklch(0.47 0.035 250);
+  --border: oklch(0.9 0.018 240);
   color-scheme: light;
 }
 
 .dark {
-  --surface: oklch(0.17 0.02 230);
-  --surface-muted: oklch(0.21 0.025 230);
-  --surface-raised: oklch(0.24 0.025 230);
-  --fg: oklch(0.96 0.01 210);
-  --fg-muted: oklch(0.75 0.02 220);
-  --border: oklch(0.32 0.03 230);
+  --surface: oklch(0.17 0.03 255);
+  --surface-muted: oklch(0.2 0.035 255);
+  --surface-raised: oklch(0.23 0.04 255);
+  --fg: oklch(0.96 0.01 230);
+  --fg-muted: oklch(0.76 0.025 240);
+  --border: oklch(0.32 0.04 255);
   color-scheme: dark;
 }
 
@@ -36,17 +36,33 @@
 
 @theme {
   --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  /* Serif display face, echoing the wordmark of the PATHOS logo. */
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, serif;
 
-  --color-brand-50: oklch(0.97 0.02 200);
-  --color-brand-100: oklch(0.93 0.045 200);
-  --color-brand-200: oklch(0.87 0.08 200);
-  --color-brand-300: oklch(0.79 0.11 205);
-  --color-brand-400: oklch(0.7 0.13 210);
-  --color-brand-500: oklch(0.6 0.13 215);
-  --color-brand-600: oklch(0.52 0.12 220);
-  --color-brand-700: oklch(0.45 0.1 222);
-  --color-brand-800: oklch(0.38 0.08 225);
-  --color-brand-900: oklch(0.31 0.06 228);
+  /* Brand: the deep navy of the logo wordmark and rib cage. */
+  --color-brand-50: oklch(0.97 0.012 245);
+  --color-brand-100: oklch(0.93 0.025 245);
+  --color-brand-200: oklch(0.86 0.045 245);
+  --color-brand-300: oklch(0.77 0.07 245);
+  --color-brand-400: oklch(0.64 0.09 247);
+  --color-brand-500: oklch(0.53 0.1 250);
+  --color-brand-600: oklch(0.45 0.1 252);
+  --color-brand-700: oklch(0.38 0.09 254);
+  --color-brand-800: oklch(0.31 0.077 256);
+  --color-brand-900: oklch(0.25 0.064 258);
+  --color-brand-950: oklch(0.2 0.05 260);
+
+  /* Accent: the teal of the logo swoosh. */
+  --color-accent-50: oklch(0.97 0.02 195);
+  --color-accent-100: oklch(0.94 0.045 195);
+  --color-accent-200: oklch(0.88 0.075 193);
+  --color-accent-300: oklch(0.81 0.1 192);
+  --color-accent-400: oklch(0.73 0.115 192);
+  --color-accent-500: oklch(0.65 0.112 193);
+  --color-accent-600: oklch(0.57 0.1 195);
+  --color-accent-700: oklch(0.49 0.085 197);
+  --color-accent-800: oklch(0.41 0.07 200);
+  --color-accent-900: oklch(0.34 0.055 205);
 }
 
 /* ---------- Base ---------- */
@@ -60,8 +76,15 @@
     @apply bg-surface text-fg antialiased;
   }
 
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    font-optical-sizing: auto;
+  }
+
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-brand-500;
+    @apply outline-2 outline-offset-2 outline-accent-500;
   }
 
   @media (prefers-reduced-motion: no-preference) {

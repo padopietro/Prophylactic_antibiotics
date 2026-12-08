@@ -16,6 +16,7 @@ export const it: Dictionary = {
     backToTop: "Torna su",
     externalLink: "(link esterno)",
     comingSoon: "Disponibile a breve",
+    onThisPage: "In questa pagina",
   },
   nav: {
     home: "Home",
@@ -109,7 +110,11 @@ export const it: Dictionary = {
       institutions: {
         heading: "Istituzioni del comitato direttivo",
         intro:
-          "PATHOS è promosso da Oxford University Hospitals NHS Foundation Trust e guidato da un comitato direttivo multidisciplinare di queste istituzioni.",
+          "PATHOS è promosso dalla Fondazione IRCCS Policlinico San Matteo di Pavia e guidato da un comitato direttivo multidisciplinare di queste istituzioni. Nel Regno Unito lo studio è condotto tramite [TERN](tern), il Trainee Emergency Research Network.",
+        mapAlt: "Mappa del mondo con evidenziati i paesi delle istituzioni del comitato direttivo di PATHOS",
+        countriesLabel: "paesi",
+        institutionsLabel: "istituzioni",
+        europeLabel: "Europa",
       },
     },
     about: {
@@ -185,6 +190,7 @@ export const it: Dictionary = {
           heading: "Quali centri possono partecipare",
           paragraphs: [
             "I centri sono reclutati attraverso le reti traumatologiche esistenti per rappresentare paesi di diversi continenti, livelli di reddito secondo la Banca Mondiale e sistemi sanitari. In ogni paese puntiamo a includere diverse tipologie di ospedale, con almeno un trauma center maggiore.",
+            "Nel Regno Unito lo studio è condotto da [TERN](tern) (Trainee Emergency Research Network). TERN mette a disposizione una rete di centri e di collaboratori che hanno già lavorato insieme in precedenti progetti di ricerca TERN, e conduce lo studio nei centri britannici partecipanti.",
             "I centri devono poter raccogliere dati demografici, anamnesi, reperti di imaging e prescrizioni antibiotiche sia in pronto soccorso sia in reparto. È preferibile la cartella clinica elettronica; sono ammesse cartelle cartacee o miste se completezza e qualità dei dati sono garantite.",
           ],
         },
@@ -214,7 +220,7 @@ export const it: Dictionary = {
           heading: "Raccolta dati",
           paragraphs: [
             "Ogni centro sceglie uno o più periodi di 30 giorni tra il 1° aprile e il 31 dicembre 2027 e include tutti i pazienti eleggibili. I pazienti sono seguiti fino alla dimissione dal pronto soccorso oppure, se ricoverati, fino al 30° giorno di degenza o al decesso.",
-            "I dati provengono solo dalle cartelle cliniche e sono inseriti in REDCap Cloud, ospitato da Oxford University Hospitals, oppure registrati su schede cartacee e caricati in seguito. Ogni paziente è identificato da un codice alfanumerico univoco. Tutti i dati vanno inviati entro 30 giorni dalla fine del periodo di raccolta del centro.",
+            "I dati provengono solo dalle cartelle cliniche e sono inseriti in un database REDCap sicuro gestito dal gruppo di studio, oppure registrati su schede cartacee e caricati in seguito. Ogni paziente è identificato da un codice alfanumerico univoco. Tutti i dati vanno inviati entro 30 giorni dalla fine del periodo di raccolta del centro.",
             "Le lesioni sono valutate con il miglior imaging disponibile (TC, poi radiografia, poi ecografia). Gli antibiotici dati per altre indicazioni, come fratture esposte o ferite contaminate, vengono registrati, e i pazienti che necessitano di drenaggio toracico sono analizzati separatamente.",
           ],
         },
@@ -232,7 +238,7 @@ export const it: Dictionary = {
         {
           heading: "Autorizzazioni e accesso ai dati",
           paragraphs: [
-            "Lo studio non modifica le cure e usa solo dati di routine, quindi nel Regno Unito si adotta un approccio proporzionato con esenzione dal consenso, previa approvazione del comitato etico. Fuori dal Regno Unito ogni team locale ottiene le autorizzazioni richieste dall'ospedale e dalle norme nazionali prima di caricare i dati.",
+            "Lo studio non modifica le cure e usa solo dati di routine. Il protocollo è sottoposto al comitato etico del promotore, la Fondazione IRCCS Policlinico San Matteo. Ogni altro centro ottiene le autorizzazioni richieste dall'ospedale e dalle norme nazionali, comprese le modalità di consenso, prima di caricare i dati.",
             "Lo studio sarà pre-registrato su ClinicalTrials.gov e riportato secondo le linee guida STROBE. I collaboratori possono accedere ai dati del proprio centro per tutta la durata dello studio, e tutti i risultati saranno pubblicati su riviste open access.",
           ],
         },
@@ -277,7 +283,7 @@ export const it: Dictionary = {
         {
           heading: "Devo dare il consenso?",
           paragraphs: [
-            "Poiché lo studio usa solo informazioni già registrate durante le cure e non modifica i trattamenti, nel Regno Unito un comitato etico può autorizzarne l'uso senza chiedere il consenso a ogni singolo paziente. Questo aiuta a rappresentare tutti i tipi di pazienti. Negli altri paesi ogni ospedale segue le proprie regole e autorizzazioni locali.",
+            "Lo studio usa solo informazioni già registrate durante le cure e non modifica i trattamenti. Le modalità del consenso sono stabilite dai comitati etici: in Italia dal comitato del promotore, la Fondazione IRCCS Policlinico San Matteo di Pavia, e negli altri paesi secondo le regole e le autorizzazioni locali di ciascun ospedale.",
           ],
         },
         {
@@ -305,18 +311,6 @@ export const it: Dictionary = {
       lead: "PATHOS non ha ancora iniziato il reclutamento. La raccolta dati si svolgerà tra il 1° aprile e il 31 dicembre 2027.",
       sections: [
         {
-          heading: "Cronologia",
-          paragraphs: [],
-          items: [
-            "Sviluppo del protocollo da parte del comitato direttivo internazionale",
-            "Pre-registrazione su ClinicalTrials.gov",
-            "Studio pilota in alcuni centri nel mondo per confermare la fattibilità",
-            "Raccolta dati: uno o più periodi di 30 giorni per centro tra il 1° aprile e il 31 dicembre 2027",
-            "Invio dei dati entro 30 giorni dalla fine del periodo di ogni centro",
-            "Analisi e pubblicazione open access dei risultati",
-          ],
-        },
-        {
           heading: "Campione previsto",
           paragraphs: [
             "Prevediamo circa 20 pazienti per centro in 150 centri, per un totale di circa 3.000 pazienti. Ipotizzando che il 20% riceva la profilassi antibiotica, questo campione permette di stimare tale proporzione con un margine di errore dell'intervallo di confidenza al 95% di ±1,43 punti percentuali.",
@@ -330,6 +324,40 @@ export const it: Dictionary = {
       metrics: {
         centres: "Centri partecipanti",
         patients: "Pazienti arruolati",
+      },
+      metricsPending: "I dati sul reclutamento compariranno qui quando inizierà la raccolta dati, ad aprile 2027.",
+      phases: {
+        heading: "A che punto siamo",
+        intro: "Le tappe principali di PATHOS, dal protocollo alla pubblicazione dei risultati.",
+        status: { done: "Completato", current: "In corso", upcoming: "In programma" },
+        items: {
+          protocol: {
+            title: "Protocollo dello studio",
+            description: "Protocollo elaborato dal comitato direttivo internazionale e multidisciplinare.",
+          },
+          ethics: {
+            title: "Approvazione etica",
+            description:
+              "Protocollo sottoposto al comitato etico del promotore, la Fondazione IRCCS Policlinico San Matteo; ogni centro ottiene poi le proprie autorizzazioni locali.",
+          },
+          registration: {
+            title: "Registrazione",
+            description: "Pre-registrazione dello studio su ClinicalTrials.gov.",
+          },
+          pilot: {
+            title: "Fase pilota",
+            description: "Studio pilota in alcuni centri nel mondo per confermarne la fattibilità.",
+          },
+          dataCollection: {
+            title: "Raccolta dati",
+            description: "1° aprile – 31 dicembre 2027: uno o più periodi di 30 giorni per centro.",
+          },
+          analysis: {
+            title: "Analisi e risultati",
+            description:
+              "Dati inviati entro 30 giorni dalla fine del periodo di ogni centro, poi analisi e pubblicazione open access.",
+          },
+        },
       },
     },
   },

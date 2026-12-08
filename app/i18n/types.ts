@@ -1,4 +1,4 @@
-import type { StudyMetricId } from "~/config/study";
+import type { StudyMetricId, StudyPhaseId, StudyPhaseStatus } from "~/config/study";
 
 /**
  * Shape of a translation dictionary. Every locale must provide every key,
@@ -43,6 +43,7 @@ export interface Dictionary {
     backToTop: string;
     externalLink: string;
     comingSoon: string;
+    onThisPage: string;
   };
   nav: Record<"home" | "about" | "healthcareProfessionals" | "patientsPublic" | "studyProgress", string>;
   footer: {
@@ -71,7 +72,16 @@ export interface Dictionary {
         steps: Array<{ title: string; description: string }>;
       };
       quote: { text: string; author: string; role: string };
-      institutions: { heading: string; intro: string };
+      institutions: {
+        heading: string;
+        intro: string;
+        /** Alt text of the world map that highlights the countries involved. */
+        mapAlt: string;
+        countriesLabel: string;
+        institutionsLabel: string;
+        /** Caption of the Europe inset on the map. */
+        europeLabel: string;
+      };
     };
     about: ContentPageCopy;
     healthcareProfessionals: ContentPageCopy & { dataCollectionCta: string };
@@ -81,6 +91,14 @@ export interface Dictionary {
       lastUpdated: string;
       ofTarget: string;
       metrics: Record<StudyMetricId, string>;
+      /** Shown instead of the recruitment figures until data collection starts. */
+      metricsPending: string;
+      phases: {
+        heading: string;
+        intro: string;
+        status: Record<StudyPhaseStatus, string>;
+        items: Record<StudyPhaseId, { title: string; description: string }>;
+      };
     };
   };
   notFound: {

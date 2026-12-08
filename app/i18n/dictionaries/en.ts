@@ -16,6 +16,7 @@ export const en: Dictionary = {
     backToTop: "Back to top",
     externalLink: "(external link)",
     comingSoon: "Coming soon",
+    onThisPage: "On this page",
   },
   nav: {
     home: "Home",
@@ -109,7 +110,11 @@ export const en: Dictionary = {
       institutions: {
         heading: "Steering committee institutions",
         intro:
-          "PATHOS is sponsored by Oxford University Hospitals NHS Foundation Trust and led by a multidisciplinary steering committee from these institutions.",
+          "PATHOS is sponsored by Fondazione IRCCS Policlinico San Matteo (Pavia, Italy) and led by a multidisciplinary steering committee from these institutions. In the United Kingdom, the study is delivered through [TERN](tern), the Trainee Emergency Research Network.",
+        mapAlt: "World map highlighting the countries of the PATHOS steering committee institutions",
+        countriesLabel: "countries",
+        institutionsLabel: "institutions",
+        europeLabel: "Europe",
       },
     },
     about: {
@@ -185,6 +190,7 @@ export const en: Dictionary = {
           heading: "Which centres can take part",
           paragraphs: [
             "Centres are recruited through existing trauma networks to represent countries from different continents, World Bank income levels and healthcare systems. In each country we aim to include different types of hospital, including at least one major trauma centre.",
+            "In the United Kingdom, the study is delivered by [TERN](tern) (Trainee Emergency Research Network). TERN provides a network of centres and collaborators who have already worked together on previous TERN research projects, and runs the study across the participating UK centres.",
             "Centres must be able to collect demographics, medical history, imaging findings and antibiotic prescriptions for both emergency department and ward care. Electronic health records are preferred; paper or hybrid records are accepted if data completeness and quality can be ensured.",
           ],
         },
@@ -214,7 +220,7 @@ export const en: Dictionary = {
           heading: "Data collection",
           paragraphs: [
             "Each centre chooses one or more 30-day periods between 1 April and 31 December 2027 and includes all eligible patients. Patients are followed until discharge from the emergency department or, if admitted, up to day 30 of hospital stay or death.",
-            "Data come only from patient records and are entered into REDCap Cloud, hosted by Oxford University Hospitals, or recorded on paper forms and uploaded later. Patients are identified by a unique alphanumeric code. All data must be submitted within 30 days of the end of the centre's collection period.",
+            "Data come only from patient records and are entered into a secure REDCap database managed by the study team, or recorded on paper forms and uploaded later. Patients are identified by a unique alphanumeric code. All data must be submitted within 30 days of the end of the centre's collection period.",
             "Injuries are assessed with the best available imaging (CT, then x-ray, then ultrasound). Antibiotics given for other indications, such as open fractures or contaminated wounds, are recorded, and patients who need a chest drain are analysed separately.",
           ],
         },
@@ -232,7 +238,7 @@ export const en: Dictionary = {
         {
           heading: "Approvals and data access",
           paragraphs: [
-            "The study does not change clinical care and uses routine records only, so a proportionate waived-consent approach is used in the UK following research ethics committee approval. Outside the UK, each local team obtains the approvals required by their hospital and national regulations before uploading data.",
+            "The study does not change clinical care and uses routine records only. The protocol is submitted to the ethics committee of the sponsor, Fondazione IRCCS Policlinico San Matteo. Every other centre obtains the approvals required by its hospital and national regulations, including the consent approach, before uploading data.",
             "The study will be pre-registered on ClinicalTrials.gov and reported following the STROBE guidelines. Collaborators can access their own centre's data throughout the study, and all results will be published in open-access journals.",
           ],
         },
@@ -277,7 +283,7 @@ export const en: Dictionary = {
         {
           heading: "Do I need to give consent?",
           paragraphs: [
-            "Because the study only uses information already recorded in routine care and does not change treatment, in the UK a research ethics committee can approve its use without asking each patient individually. This helps make sure all types of patients are represented. In other countries, each hospital follows its own local rules and approvals.",
+            "The study only uses information already recorded in routine care and does not change treatment. How consent is handled is decided by the ethics committees: in Italy by the committee of the sponsor, Fondazione IRCCS Policlinico San Matteo in Pavia, and in other countries according to each hospital's local rules and approvals.",
           ],
         },
         {
@@ -305,18 +311,6 @@ export const en: Dictionary = {
       lead: "PATHOS has not started recruiting yet. Data collection will take place between 1 April and 31 December 2027.",
       sections: [
         {
-          heading: "Timeline",
-          paragraphs: [],
-          items: [
-            "Protocol development by the international steering committee",
-            "Pre-registration on ClinicalTrials.gov",
-            "Pilot study in several centres worldwide to confirm feasibility",
-            "Data collection: one or more 30-day periods per centre between 1 April and 31 December 2027",
-            "Data submission within 30 days of the end of each centre's period",
-            "Analysis and open-access publication of the results",
-          ],
-        },
-        {
           heading: "Target sample",
           paragraphs: [
             "We expect around 20 patients per centre across 150 centres, for a total of about 3,000 patients. Assuming that 20% receive prophylactic antibiotics, this sample estimates that proportion with a 95% confidence interval margin of error of ±1.43 percentage points.",
@@ -330,6 +324,34 @@ export const en: Dictionary = {
       metrics: {
         centres: "Participating centres",
         patients: "Patients enrolled",
+      },
+      metricsPending: "Recruitment figures will appear here once data collection starts in April 2027.",
+      phases: {
+        heading: "Where we are",
+        intro: "The main steps of PATHOS, from the protocol to the publication of the results.",
+        status: { done: "Completed", current: "In progress", upcoming: "Upcoming" },
+        items: {
+          protocol: {
+            title: "Study protocol",
+            description: "Protocol developed by the international, multidisciplinary steering committee.",
+          },
+          ethics: {
+            title: "Ethics approval",
+            description:
+              "Protocol submitted to the ethics committee of the sponsor, Fondazione IRCCS Policlinico San Matteo; each centre then obtains its local approvals.",
+          },
+          registration: { title: "Registration", description: "Pre-registration of the study on ClinicalTrials.gov." },
+          pilot: { title: "Pilot phase", description: "Pilot in several centres worldwide to confirm feasibility." },
+          dataCollection: {
+            title: "Data collection",
+            description: "1 April – 31 December 2027: one or more 30-day periods per centre.",
+          },
+          analysis: {
+            title: "Analysis and results",
+            description:
+              "Data submitted within 30 days of each centre's period, then analysis and open-access publication.",
+          },
+        },
       },
     },
   },

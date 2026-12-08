@@ -3,6 +3,7 @@ import { useId, type ReactNode } from "react";
 import { cn } from "~/lib/cn";
 
 import { Container } from "./Container";
+import { LinkedText } from "./LinkedText";
 
 interface SectionProps {
   heading: string;
@@ -25,10 +26,21 @@ export function Section({ heading, intro, hideHeading = false, tone = "default",
     >
       <Container>
         <header className={cn("mb-10 max-w-2xl", hideHeading && "sr-only")}>
-          <h2 id={headingId} className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+          <h2
+            id={headingId}
+            className="text-3xl font-semibold tracking-tight text-balance text-brand-900 sm:text-4xl dark:text-white"
+          >
             {heading}
           </h2>
-          {intro && <p className="mt-4 text-lg text-pretty text-fg-muted">{intro}</p>}
+          <span
+            aria-hidden="true"
+            className="mt-4 block h-0.5 w-20 rounded-full bg-gradient-to-r from-accent-400 to-transparent"
+          />
+          {intro && (
+            <p className="mt-4 text-lg text-pretty text-fg-muted">
+              <LinkedText text={intro} />
+            </p>
+          )}
         </header>
         {children}
       </Container>

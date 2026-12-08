@@ -1,4 +1,5 @@
 import "@fontsource-variable/inter";
+import "@fontsource-variable/source-serif-4";
 import "./app.css";
 
 import { Links, Meta, Outlet, Scripts, ScrollRestoration, useLocation } from "react-router";
@@ -16,6 +17,7 @@ export const MAIN_CONTENT_ID = "main-content";
 
 export const links: Route.LinksFunction = () => [
   { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.svg`, type: "image/svg+xml" },
+  { rel: "apple-touch-icon", href: `${import.meta.env.BASE_URL}apple-touch-icon.png` },
   { rel: "manifest", href: `${import.meta.env.BASE_URL}site.webmanifest` },
 ];
 

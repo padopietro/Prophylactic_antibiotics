@@ -16,7 +16,7 @@ export function AcronymName({ expansion }: { expansion: string }) {
     <>
       {parseExpansion(expansion).map((part, index) => (
         <Fragment key={index}>
-          {part.highlighted ? <span className="font-bold text-white">{part.text}</span> : part.text}
+          {part.highlighted ? <span className="font-semibold text-accent-300">{part.text}</span> : part.text}
         </Fragment>
       ))}
     </>

@@ -28,7 +28,7 @@ npm run dev        # http://localhost:5173
 ```
 app/
   config/          Language-independent settings
-    site.ts        Site name, URL, contacts, external links, sponsors
+    site.ts        Site name, URL, contacts, external links, institutions
     study.ts       Study status and recruitment figures
     pages.ts       Page list (single source of truth for routes, nav, sitemap)
   i18n/            Internationalisation
@@ -48,15 +48,16 @@ public/            Static files (favicon, manifest, images, logos)
 
 1. **Text**: edit `app/i18n/dictionaries/en.ts` and `it.ts`. Every placeholder is marked
    in the code with `TODO(content)`.
-2. **Links, contacts, sponsors**: edit `app/config/site.ts`. Links set to `"#"` are shown as
-   "Coming soon" and are not clickable.
+2. **Links, contacts, institutions**: edit `app/config/site.ts`. Links set to `"#"` are shown as
+   "Coming soon" and are not clickable. Inside dictionary text, `[TERN](tern)` links the word to
+   `EXTERNAL_LINKS.tern`; while that link is `"#"` the word is shown as plain text.
 3. **Recruitment figures**: edit `app/config/study.ts`.
-4. **Study logo**: the emblem lives in `public/logo-mark.png` and is referenced by `SITE.logo`
+4. **Study logo**: the emblem lives in `public/logo-mark.webp` and is referenced by `SITE.logo`
    (`app/config/site.ts`). It is shown in the home banner, header and footer; replace the file
    (an SVG is ideal) to update it everywhere.
 5. **Institution logos**: put them in `public/logos/` and add `logo: "/logos/name.svg"` to the
    entry in `INSTITUTIONS`.
-6. **Social preview image**: add a 1200×630 `public/og-image.png` and set `SITE.ogImage`.
+6. **Social preview image**: `public/og-image.png` (1200×630) is referenced by `SITE.ogImage`; replace the file to update it.
 
 ### Adding a language
 

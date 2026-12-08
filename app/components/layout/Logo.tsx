@@ -8,9 +8,9 @@ const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^
 /** Small mark for header and footer: the study logo when configured, a placeholder capsule otherwise. */
 export function Logo({ className }: { className?: string }) {
   if (SITE.logo) {
-    // White tile keeps the emblem (drawn on white) legible in dark mode.
+    // In dark mode a white tile keeps the navy emblem legible.
     return (
-      <span className={cn("grid place-items-center rounded-lg bg-white p-0.5 ring-1 ring-border", className)}>
+      <span className={cn("grid place-items-center rounded-lg dark:bg-white dark:p-0.5", className)}>
         <img src={assetUrl(SITE.logo)} alt="" className="size-full object-contain" />
       </span>
     );
@@ -27,7 +27,13 @@ export function HeroLogo({ className }: { className?: string }) {
 
   if (SITE.logo) {
     return (
-      <div className={cn(frame, "overflow-hidden bg-white p-1.5 shadow-xl ring-4 ring-white/20", className)}>
+      <div
+        className={cn(
+          frame,
+          "overflow-hidden bg-white p-1.5 shadow-2xl ring-1 shadow-black/30 ring-accent-300/40 ring-offset-8 ring-offset-transparent",
+          className,
+        )}
+      >
         <img src={assetUrl(SITE.logo)} alt={`${SITE.name} logo`} className="size-full object-contain" />
       </div>
     );

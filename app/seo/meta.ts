@@ -71,7 +71,14 @@ function seoTags({ locale, path, seo, noIndex = false }: SeoTagsInput): MetaDesc
       property: "og:locale:alternate",
       content: LOCALE_DETAILS[other].ogLocale,
     })),
-    ...(imageUrl ? [{ property: "og:image", content: imageUrl }] : []),
+    ...(imageUrl
+      ? [
+          { property: "og:image", content: imageUrl },
+          { property: "og:image:width", content: "1200" },
+          { property: "og:image:height", content: "630" },
+          { property: "og:image:alt", content: SITE.name },
+        ]
+      : []),
 
     { name: "twitter:card", content: imageUrl ? "summary_large_image" : "summary" },
     ...(SITE.twitterHandle ? [{ name: "twitter:site", content: SITE.twitterHandle }] : []),

@@ -1,3 +1,4 @@
+import { ClockIcon } from "~/components/ui/icons";
 import { Section } from "~/components/ui/Section";
 import { STUDY } from "~/config/study";
 import { useI18n } from "~/i18n";
@@ -7,6 +8,18 @@ import { formatDate, formatNumber, formatPercent } from "~/lib/format";
 export function StudyMetrics() {
   const { t, locale } = useI18n();
   const copy = t.pages.studyProgress;
+  const hasStarted = STUDY.metrics.some((metric) => metric.current > 0);
+
+  if (!hasStarted) {
+    return (
+      <Section heading={copy.metricsHeading} tone="muted">
+        <p className="reveal flex max-w-3xl items-start gap-4 rounded-2xl border border-accent-200 bg-surface-raised p-6 text-lg text-fg-muted dark:border-accent-800">
+          <ClockIcon className="mt-0.5 size-6 shrink-0 text-accent-600 dark:text-accent-300" />
+          {copy.metricsPending}
+        </p>
+      </Section>
+    );
+  }
 
   return (
     <Section heading={copy.metricsHeading} tone="muted">
@@ -30,7 +43,7 @@ export function StudyMetrics() {
                 aria-valuenow={metric.current}
                 className="mt-5 h-2 overflow-hidden rounded-full bg-surface-muted"
               >
-                <div className="h-full rounded-full bg-brand-500" style={{ width: `${ratio * 100}%` }} />
+                <div className="h-full rounded-full bg-accent-500" style={{ width: `${ratio * 100}%` }} />
               </div>
               <p className="mt-2 text-sm text-fg-muted">
                 {formatPercent(ratio, locale)} {copy.ofTarget}

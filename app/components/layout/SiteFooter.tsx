@@ -8,22 +8,22 @@ import { useI18n } from "~/i18n";
 
 import { Logo } from "./Logo";
 
-const headingClass = "text-sm font-semibold tracking-wide text-fg uppercase";
-const linkClass = "text-fg-muted transition-colors hover:text-brand-700 dark:hover:text-brand-300";
+const headingClass = "font-sans text-xs font-semibold tracking-[0.2em] text-accent-300 uppercase";
+const linkClass = "text-brand-100 transition-colors hover:text-white";
 
 export function SiteFooter() {
   const { t, localize } = useI18n();
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border bg-surface-muted">
+    <footer className="relative bg-brand-950 text-white">
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-2">
-          <p className="flex items-center gap-2.5 font-semibold">
-            <Logo className="size-8" />
+          <p className="flex items-center gap-3 font-serif text-xl font-semibold">
+            <Logo className="size-10 rounded-lg bg-white p-0.5" />
             {SITE.name}
           </p>
-          <p className="mt-4 max-w-sm text-sm text-fg-muted">{t.footer.tagline}</p>
+          <p className="mt-4 max-w-sm text-sm text-brand-200">{t.footer.tagline}</p>
         </div>
 
         <nav aria-label={t.footer.navigationHeading}>
@@ -42,7 +42,7 @@ export function SiteFooter() {
         <div>
           <h2 className={headingClass}>{t.footer.contactHeading}</h2>
           <address className="mt-4 space-y-2 text-sm not-italic">
-            <p className="text-fg-muted">
+            <p className="text-brand-200">
               {CONTACT.addressLines.map((line) => (
                 <span key={line} className="block">
                   {line}
@@ -78,7 +78,7 @@ export function SiteFooter() {
         </div>
       </Container>
 
-      <Container className="flex flex-col gap-2 border-t border-border py-6 text-xs text-fg-muted sm:flex-row sm:justify-between">
+      <Container className="flex flex-col gap-2 border-t border-white/10 py-6 text-xs text-brand-200 sm:flex-row sm:justify-between">
         <p>
           © {year} {SITE.name}. {t.footer.rights}
         </p>
