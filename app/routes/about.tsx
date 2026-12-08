@@ -7,12 +7,12 @@ export const meta: Route.MetaFunction = ({ location }) => pageMeta("about", loca
 
 /** Illustrated icons, in section order: global burden, pneumonia, evidence gap, aims, steering committee, future trial. */
 const SECTION_ICONS = [
-  "icons/about/global-burden.webp",
-  "icons/about/pneumonia.webp",
-  "icons/about/evidence-gap.webp",
-  "icons/about/aims.webp",
-  "icons/about/steering-committee.webp",
-  "icons/about/randomised-trial.webp",
+  "icons/sections/global-burden.webp",
+  "icons/sections/pneumonia.webp",
+  "icons/sections/evidence-gap.webp",
+  "icons/sections/aims.webp",
+  "icons/sections/steering-committee.webp",
+  "icons/sections/randomised-trial.webp",
 ];
 
 export default function About() {

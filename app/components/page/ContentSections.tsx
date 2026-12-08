@@ -59,18 +59,18 @@ export function ContentSections({ sections, icons = [] }: ContentSectionsProps) 
                   className="flex items-center gap-3 text-2xl font-semibold tracking-tight text-brand-900 sm:text-3xl dark:text-white"
                 >
                   {typeof Icon === "string" ? (
-                    // Illustrated tile; a white plate keeps its navy strokes legible in dark mode.
+                    // Illustrated icon shown as supplied; in dark mode a white plate keeps the navy strokes legible.
                     <img
                       src={`${import.meta.env.BASE_URL}${Icon.replace(/^\//, "")}`}
                       alt=""
                       width={192}
                       height={192}
                       loading="lazy"
-                      className="size-16 shrink-0 rounded-2xl sm:size-[4.5rem] dark:bg-white"
+                      className="size-24 shrink-0 object-contain sm:size-28 dark:rounded-2xl dark:bg-white dark:p-1.5"
                     />
                   ) : (
                     Icon && (
-                      <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-accent-50 text-accent-700 dark:bg-accent-900/40 dark:text-accent-200">
+                      <span className="grid size-11 shrink-0 place-items-center rounded-full bg-gradient-to-br from-accent-200 to-accent-300 text-brand-900 shadow-sm ring-2 ring-brand-800/15 ring-offset-2 ring-offset-surface">
                         <Icon className="size-5" strokeWidth={1.8} />
                       </span>
                     )
