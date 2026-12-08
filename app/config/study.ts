@@ -1,11 +1,13 @@
 /**
- * Study facts used for the progress page and structured data (schema.org MedicalStudy).
+ * PATHOS study facts used by the progress page and structured data (schema.org MedicalStudy).
  * Labels are translated in the dictionaries; only data lives here.
- *
- * TODO(content): replace placeholder figures with real ones.
+ * Source: PATHOS study protocol.
  */
 
-export type StudyMetricId = "centres" | "countries" | "patients";
+export type StudyMetricId = "centres" | "patients";
+
+export type StudyPhaseId = "protocol" | "ethics" | "registration" | "pilot" | "dataCollection" | "analysis";
+export type StudyPhaseStatus = "done" | "current" | "upcoming";
 
 export interface StudyMetric {
   id: StudyMetricId;
@@ -14,15 +16,29 @@ export interface StudyMetric {
 }
 
 export const STUDY = {
+  acronym: "PATHOS",
+  /** Full name; letters in [brackets] form the acronym and are highlighted in the hero. */
+  expansion: "[P]rophylactic [A]ntibiotics in [THO]racic trauma – observational [S]tudy",
   /** schema.org MedicalStudyStatus: ActiveNotRecruiting | Completed | EnrollingByInvitation | NotYetRecruiting | Recruiting | ResultsAvailable | Suspended | Terminated | Withdrawn */
-  status: "Recruiting",
+  status: "NotYetRecruiting",
   /** ISO date (YYYY-MM-DD) of the last progress update. */
-  lastUpdated: "2026-11-24",
-  healthCondition: "Surgical site infection",
-  studySubject: "Antibiotic prophylaxis",
+  lastUpdated: "2026-11-28",
+  dataCollection: { start: "2027-04-01", end: "2027-12-31" },
+  healthConditions: ["Rib fractures", "Blunt thoracic trauma", "Pneumonia"],
+  studySubject: "Prophylactic antibiotics",
+  sponsor: "Fondazione IRCCS Policlinico San Matteo",
+  /** Study phases in order; update `status` as the study moves on (shown on the progress page). */
+  phases: [
+    { id: "protocol", status: "done" },
+    { id: "ethics", status: "current" },
+    { id: "registration", status: "upcoming" },
+    { id: "pilot", status: "upcoming" },
+    { id: "dataCollection", status: "upcoming" },
+    { id: "analysis", status: "upcoming" },
+  ] satisfies Array<{ id: StudyPhaseId; status: StudyPhaseStatus }>,
+  /** Recruitment so far vs protocol targets (150 centres × ~20 patients). */
   metrics: [
-    { id: "centres", current: 42, target: 100 },
-    { id: "countries", current: 12, target: 30 },
-    { id: "patients", current: 1250, target: 5000 },
+    { id: "centres", current: 0, target: 150 },
+    { id: "patients", current: 0, target: 3000 },
   ] satisfies StudyMetric[],
 } as const;

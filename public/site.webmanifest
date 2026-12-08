@@ -1,8 +1,11 @@
 {
-  "name": "Prophylactic Antibiotics Study",
-  "short_name": "PAS",
-  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
-  "theme_color": "#0e7490",
+  "name": "PATHOS Study",
+  "short_name": "PATHOS",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ],
+  "theme_color": "#0c2c4e",
   "background_color": "#ffffff",
   "display": "standalone"
 }

@@ -1,4 +1,4 @@
-import type { StudyMetricId } from "~/config/study";
+import type { StudyMetricId, StudyPhaseId, StudyPhaseStatus } from "~/config/study";
 
 /**
  * Shape of a translation dictionary. Every locale must provide every key,
@@ -15,6 +15,8 @@ export interface SeoCopy {
 export interface TextSection {
   heading: string;
   paragraphs: string[];
+  /** Optional bullet list rendered after the paragraphs. */
+  items?: string[];
 }
 
 export interface ContentPageCopy {
@@ -25,11 +27,8 @@ export interface ContentPageCopy {
   sections: TextSection[];
 }
 
-export interface LinkCardCopy {
-  title: string;
-  description: string;
-  cta: string;
-}
+export type QuickLinkId =
+  "originalStudies" | "readPaper" | "healthcareProfessionals" | "patientsPublic" | "translations";
 
 export interface Dictionary {
   common: {
@@ -44,6 +43,7 @@ export interface Dictionary {
     backToTop: string;
     externalLink: string;
     comingSoon: string;
+    onThisPage: string;
   };
   nav: Record<"home" | "about" | "healthcareProfessionals" | "patientsPublic" | "studyProgress", string>;
   footer: {
@@ -62,25 +62,26 @@ export interface Dictionary {
         lead: string;
         primaryCta: string;
         secondaryCta: string;
+        /** Key figures shown under the hero, e.g. { value: "150", label: "centres" }. */
+        facts: Array<{ value: string; label: string }>;
       };
-      audiences: {
-        heading: string;
-        healthcareProfessionals: LinkCardCopy;
-        patientsPublic: LinkCardCopy;
-      };
+      quickLinks: { heading: string } & Record<QuickLinkId, { title: string; description: string }>;
       design: {
         heading: string;
         intro: string;
         steps: Array<{ title: string; description: string }>;
       };
-      resources: {
-        heading: string;
-        protocol: LinkCardCopy;
-        publication: LinkCardCopy;
-        translations: LinkCardCopy;
-      };
       quote: { text: string; author: string; role: string };
-      sponsors: { heading: string; intro: string };
+      institutions: {
+        heading: string;
+        intro: string;
+        /** Alt text of the world map that highlights the countries involved. */
+        mapAlt: string;
+        countriesLabel: string;
+        institutionsLabel: string;
+        /** Caption of the Europe inset on the map. */
+        europeLabel: string;
+      };
     };
     about: ContentPageCopy;
     healthcareProfessionals: ContentPageCopy & { dataCollectionCta: string };
@@ -90,6 +91,14 @@ export interface Dictionary {
       lastUpdated: string;
       ofTarget: string;
       metrics: Record<StudyMetricId, string>;
+      /** Shown instead of the recruitment figures until data collection starts. */
+      metricsPending: string;
+      phases: {
+        heading: string;
+        intro: string;
+        status: Record<StudyPhaseStatus, string>;
+        items: Record<StudyPhaseId, { title: string; description: string }>;
+      };
     };
   };
   notFound: {

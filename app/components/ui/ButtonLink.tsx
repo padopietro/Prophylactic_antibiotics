@@ -8,9 +8,12 @@ import { SmartLink } from "./SmartLink";
 
 const VARIANTS = {
   primary:
-    "bg-brand-600 text-white shadow-sm hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400 dark:text-brand-900",
+    "bg-brand-800 text-white shadow-sm hover:bg-brand-700 dark:bg-accent-400 dark:text-brand-950 dark:hover:bg-accent-300",
+  /** For navy bands (page heroes), where the navy primary button would disappear. */
+  onDark:
+    "bg-white text-brand-900 shadow-sm hover:bg-accent-100 dark:bg-accent-400 dark:text-brand-950 dark:hover:bg-accent-300",
   secondary:
-    "border border-border bg-surface-raised text-fg hover:border-brand-400 hover:text-brand-700 dark:hover:text-brand-200",
+    "border border-border bg-surface-raised text-fg hover:border-accent-400 hover:text-brand-800 dark:hover:text-accent-200",
 } as const;
 
 interface ButtonLinkProps {

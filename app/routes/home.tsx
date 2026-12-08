@@ -1,9 +1,8 @@
 import type { Route } from "./+types/home";
-import { AudienceSection } from "~/components/home/AudienceSection";
 import { HomeHero } from "~/components/home/HomeHero";
+import { InstitutionsSection } from "~/components/home/InstitutionsSection";
+import { QuickLinksSection } from "~/components/home/QuickLinksSection";
 import { QuoteSection } from "~/components/home/QuoteSection";
-import { ResourcesSection } from "~/components/home/ResourcesSection";
-import { SponsorsSection } from "~/components/home/SponsorsSection";
 import { StudyDesignSection } from "~/components/home/StudyDesignSection";
 import { pageMeta } from "~/seo/meta";
 
@@ -13,11 +12,10 @@ export default function Home() {
   return (
     <>
       <HomeHero />
-      <AudienceSection />
+      <QuickLinksSection />
       <StudyDesignSection />
-      <ResourcesSection />
       <QuoteSection />
-      <SponsorsSection />
+      <InstitutionsSection />
     </>
   );
 }
