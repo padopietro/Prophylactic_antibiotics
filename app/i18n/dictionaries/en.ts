@@ -130,48 +130,48 @@ export const en: Dictionary = {
         {
           heading: "A global burden",
           paragraphs: [
-            "Blunt thoracic trauma accounts for more than 15% of all trauma-related admissions to emergency departments worldwide and is an independent predictor of mortality. Rib fractures are the most frequent injury associated with blunt chest trauma.",
-            "The Global Burden of Disease Study 2019 estimated 4.1 million new cases of sternal and rib fractures worldwide, accounting for about 191,000 years lived with disability. The absolute burden of these injuries is projected to keep increasing through 2030.",
+            "Blunt thoracic trauma accounts for **more than 15% of all trauma-related admissions** to emergency departments worldwide and is an **independent predictor of mortality**. Rib fractures are the most frequent injury associated with blunt chest trauma.",
+            "The Global Burden of Disease Study 2019 estimated **4.1 million new cases** of sternal and rib fractures worldwide, accounting for about 191,000 years lived with disability. The absolute burden of these injuries is projected to keep increasing through 2030.",
           ],
         },
         {
           heading: "Pneumonia after rib fractures",
           paragraphs: [
-            "Pneumonia is one of the most impactful complications of rib fractures. Pain limits breathing and coughing, which can lead to retained secretions, collapse of parts of the lung and bacterial growth.",
-            "In patients with severe thoracic trauma requiring mechanical ventilation, pneumonia may develop early (before 48 hours) as community-related, also called trauma-associated, pneumonia, or after day 4 as ventilator-associated pneumonia.",
-            "Pneumonia is also observed in hospitalised thoracic trauma patients who do not require mechanical ventilation, with varying incidence according to the different design of observational studies (4.3%–24.5%). In a large analysis of more than 17,000 patients with rib fractures, pneumonia (6%) was associated with a 3.5-fold higher odds of death. Older adults and people with chronic lung disease are especially at risk, even after one or two rib fractures.",
+            "Pneumonia is **one of the most impactful complications** of rib fractures. Pain limits breathing and coughing, which can lead to retained secretions, collapse of parts of the lung and bacterial growth.",
+            "In patients with severe thoracic trauma requiring mechanical ventilation, pneumonia may develop **early (before 48 hours)** as community-related, also called trauma-associated, pneumonia, or **after day 4** as ventilator-associated pneumonia.",
+            "Pneumonia is also observed in hospitalised thoracic trauma patients who do not require mechanical ventilation, with varying incidence according to the different design of observational studies (4.3%–24.5%). In a large analysis of more than 17,000 patients with rib fractures, pneumonia (6%) was associated with a **3.5-fold higher odds of death**. **Older adults and people with chronic lung disease** are especially at risk, even after one or two rib fractures.",
           ],
         },
         {
           heading: "The evidence gap",
           paragraphs: [
-            "Randomised trials and a meta-analysis support prophylactic antibiotics only for chest trauma requiring a chest drain, a practice endorsed by guidelines. Many patients with rib fractures need neither a chest drain nor intubation, yet remain at risk of pneumonia.",
-            "No trial has studied prophylactic antibiotics in this broader population. Decisions to prescribe or withhold them are therefore driven by clinician preference, local practice or institutional protocols. A recent survey of emergency clinicians in Europe and the UK found substantial variation between countries.",
+            "Randomised trials and a meta-analysis support prophylactic antibiotics **only for chest trauma requiring a chest drain**, a practice endorsed by guidelines. Many patients with rib fractures **need neither a chest drain nor intubation**, yet remain at risk of pneumonia.",
+            "**No trial has studied prophylactic antibiotics in this broader population**. Decisions to prescribe or withhold them are therefore driven by clinician preference, local practice or institutional protocols. A recent survey of emergency clinicians in Europe and the UK found **substantial variation between countries**.",
           ],
         },
         {
           heading: "Aims",
           paragraphs: [
-            "The primary aim is to determine how often prophylactic antibiotics are used in adults with blunt thoracic trauma and radiologically confirmed rib fractures who do not require a chest drain. Secondary aims are to:",
+            "The primary aim is to determine **how often prophylactic antibiotics are used** in adults with blunt thoracic trauma and radiologically confirmed rib fractures who do not require a chest drain. Secondary aims are to:",
           ],
           items: [
-            "Quantify variation in prescribing across countries, healthcare systems, hospital types and specialties, and the patient and injury characteristics associated with it.",
-            "Describe how antibiotics are used: timing, setting, duration, route, class and adverse events.",
-            "Describe outcomes: in-hospital pneumonia and mortality, intensive care admission, mechanical ventilation and length of stay.",
-            "Describe care pathways and specialties involved, including the use of protocols and prediction tools such as the STUMBL score or RibScore.",
+            "**Quantify variation in prescribing** across countries, healthcare systems, hospital types and specialties, and the patient and injury characteristics associated with it.",
+            "**Describe how antibiotics are used**: timing, setting, duration, route, class and adverse events.",
+            "**Describe outcomes**: in-hospital pneumonia and mortality, intensive care admission, mechanical ventilation and length of stay.",
+            "**Describe care pathways** and specialties involved, including the use of protocols and prediction tools such as the STUMBL score or RibScore.",
           ],
         },
         {
           heading: "Steering committee",
           paragraphs: [
-            "The study is overseen by a global, multidisciplinary steering committee spanning emergency medicine, anaesthesia and intensive care, physiotherapy, surgery and respiratory medicine. It also includes experts in antimicrobial stewardship and resistance, a clinical epidemiologist and a patient representative. An international advisory committee is being formed to support delivery across regions.",
-            "Members: Ilenia Mascherona and Santi Di Pietro (joint leads), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino and Stefano Perlini.",
+            "The study is overseen by a **global, multidisciplinary steering committee** spanning emergency medicine, anaesthesia and intensive care, physiotherapy, surgery and respiratory medicine. It also includes experts in antimicrobial stewardship and resistance, a clinical epidemiologist and a patient representative. An international advisory committee is being formed to support delivery across regions.",
+            "Members: **Ilenia Mascherona and Santi Di Pietro** (joint leads), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino and Stefano Perlini.",
           ],
         },
         {
           heading: "Towards a randomised trial",
           paragraphs: [
-            "As an observational study, PATHOS cannot show whether prophylactic antibiotics prevent pneumonia. It will instead identify the patient groups and settings in which they are most often prescribed, providing the evidence needed to design a large placebo-controlled randomised trial.",
+            "As an observational study, PATHOS cannot show whether prophylactic antibiotics prevent pneumonia. It will instead identify the patient groups and settings in which they are most often prescribed, providing the evidence needed to design a **large placebo-controlled randomised trial**.",
           ],
         },
       ],
@@ -189,25 +189,25 @@ export const en: Dictionary = {
         {
           heading: "Which centres can take part",
           paragraphs: [
-            "Centres are recruited through existing trauma networks to represent countries from different continents, World Bank income levels and healthcare systems. In each country we aim to include different types of hospital, including at least one major trauma centre.",
+            "Centres are recruited through existing trauma networks to represent countries from different continents, World Bank income levels and healthcare systems. In each country we aim to include different types of hospital, including **at least one major trauma centre**.",
             "In the United Kingdom, the study is delivered by [TERN](tern) (Trainee Emergency Research Network). TERN provides a network of centres and collaborators who have already worked together on previous TERN research projects, and runs the study across the participating UK centres.",
-            "Centres must be able to collect demographics, medical history, imaging findings and antibiotic prescriptions for both emergency department and ward care. Electronic health records are preferred; paper or hybrid records are accepted if data completeness and quality can be ensured.",
+            "Centres must be able to collect demographics, medical history, imaging findings and antibiotic prescriptions for both emergency department and ward care. **Electronic health records are preferred**; paper or hybrid records are accepted if data completeness and quality can be ensured.",
           ],
         },
         {
           heading: "Local study team",
           paragraphs: [],
           items: [
-            "One local lead and up to three collaborators responsible for data collection and entry.",
-            "In selected centres, an independent data validator reviews case ascertainment for 10% of reported cases.",
-            "The local lead completes a centre survey on hospital setting, infrastructure and capacity.",
-            "A pilot phase in several centres will confirm feasibility; pilot data are not included in the final dataset.",
+            "**One local lead and up to three collaborators** responsible for data collection and entry.",
+            "In selected centres, an **independent data validator** reviews case ascertainment for 10% of reported cases.",
+            "The local lead completes a **centre survey** on hospital setting, infrastructure and capacity.",
+            "**A pilot phase** in several centres will confirm feasibility; pilot data are not included in the final dataset.",
           ],
         },
         {
           heading: "Patient eligibility",
           paragraphs: [
-            "Include all adults (18 years or over) attending the emergency department with one or more radiologically confirmed rib fractures who are either discharged home or admitted to any ward, including intensive care. Exclude patients with:",
+            "Include **all adults (18 years or over)** attending the emergency department with **one or more radiologically confirmed rib fractures** who are either discharged home or admitted to any ward, including intensive care. Exclude patients with:",
           ],
           items: [
             "Old or pathological rib fractures",
@@ -219,27 +219,27 @@ export const en: Dictionary = {
         {
           heading: "Data collection",
           paragraphs: [
-            "Each centre chooses one or more 30-day periods between 1 April and 31 December 2027 and includes all eligible patients. Patients are followed until discharge from the emergency department or, if admitted, up to day 30 of hospital stay or death.",
-            "Data come only from patient records and are entered into a secure REDCap database managed by the study team, or recorded on paper forms and uploaded later. Patients are identified by a unique alphanumeric code. All data must be submitted within 30 days of the end of the centre's collection period.",
-            "Injuries are assessed with the best available imaging (CT, then x-ray, then ultrasound). Antibiotics given for other indications, such as open fractures or contaminated wounds, are recorded, and patients who need a chest drain are analysed separately.",
+            "Each centre chooses one or more **30-day periods between 1 April and 31 December 2027** and includes all eligible patients. Patients are followed until discharge from the emergency department or, if admitted, up to day 30 of hospital stay or death.",
+            "Data come **only from patient records** and are entered into a secure REDCap database managed by the study team, or recorded on paper forms and uploaded later. Patients are identified by a unique alphanumeric code. All data must be submitted **within 30 days of the end** of the centre's collection period.",
+            "Injuries are assessed with the best available imaging (CT, then x-ray, then ultrasound). Antibiotics given for other indications, such as open fractures or contaminated wounds, are recorded, and **patients who need a chest drain are analysed separately**.",
           ],
         },
         {
           heading: "Classifying antibiotic use",
           paragraphs: [
-            "When no other indication is documented, antibiotics are presumed to be given for the chest injury and classified as prophylactic or therapeutic using the information available at the first dose. Treatment is considered therapeutic when pneumonia criteria are met:",
+            "When no other indication is documented, antibiotics are presumed to be given for the chest injury and **classified as prophylactic or therapeutic** using the information available at the first dose. Treatment is considered therapeutic when **pneumonia criteria are met**:",
           ],
           items: [
-            "Radiological (at least one): new consolidation on chest x-ray, CT findings or lung ultrasound features consistent with pneumonia.",
-            "Clinical (at least two): fever ≥ 38 °C, productive cough with purulent sputum, worsening respiratory symptoms, crackles or rales.",
-            "Microbiological (at least one): positive respiratory or blood cultures.",
+            "**Radiological (at least one):** new consolidation on chest x-ray, CT findings or lung ultrasound features consistent with pneumonia.",
+            "**Clinical (at least two):** fever ≥ 38 °C, productive cough with purulent sputum, worsening respiratory symptoms, crackles or rales.",
+            "**Microbiological (at least one):** positive respiratory or blood cultures.",
           ],
         },
         {
           heading: "Approvals and data access",
           paragraphs: [
-            "The study does not change clinical care and uses routine records only. The protocol is submitted to the ethics committee of the sponsor, Fondazione IRCCS Policlinico San Matteo. Every other centre obtains the approvals required by its hospital and national regulations, including the consent approach, before uploading data.",
-            "The study will be pre-registered on ClinicalTrials.gov and reported following the STROBE guidelines. Collaborators can access their own centre's data throughout the study, and all results will be published in open-access journals.",
+            "**The study does not change clinical care** and uses routine records only. The protocol is submitted to the ethics committee of the sponsor, Fondazione IRCCS Policlinico San Matteo. Every other centre obtains the approvals required by its hospital and national regulations, including the consent approach, before uploading data.",
+            "The study will be **pre-registered on ClinicalTrials.gov** and reported following the STROBE guidelines. Collaborators can access their own centre's data throughout the study, and all results will be **published in open-access journals**.",
           ],
         },
       ],
@@ -258,44 +258,44 @@ export const en: Dictionary = {
         {
           heading: "What is this study about?",
           paragraphs: [
-            "When ribs are broken, pain can make it hard to breathe deeply and cough. This can let mucus build up in the lungs and lead to pneumonia, especially in older people and those with lung conditions.",
-            "Some doctors give antibiotics early to try to prevent pneumonia, while others do not. For patients who do not need a chest tube, there is currently no research showing which approach is best. PATHOS will collect information on what doctors do today in hospitals around the world.",
+            "When ribs are broken, pain can make it hard to breathe deeply and cough. This can let mucus build up in the lungs and **lead to pneumonia**, especially in older people and those with lung conditions.",
+            "Some doctors give antibiotics early to try to prevent pneumonia, while others do not. For patients who do not need a chest tube, **there is currently no research showing which approach is best**. PATHOS will collect information on what doctors do today in hospitals around the world.",
           ],
         },
         {
           heading: "Will taking part change my care?",
           paragraphs: [
-            "No. PATHOS is an observational study: your doctors will treat you exactly as they normally would. The research team does not take part in your care and will not contact you during or after your hospital stay. There is no clinical risk to you.",
+            "No. PATHOS is an observational study: your doctors will **treat you exactly as they normally would**. The research team does not take part in your care and will not contact you during or after your hospital stay. **There is no clinical risk to you**.",
           ],
         },
         {
           heading: "What information is collected?",
           paragraphs: [
-            "Trained members of the hospital team collect a limited set of information from your medical records, such as your age, medical history, injuries, any antibiotics given and how you recovered in hospital.",
+            "Trained members of the hospital team collect a limited set of information **from your medical records**, such as your age, medical history, injuries, any antibiotics given and how you recovered in hospital.",
           ],
           items: [
-            "Information that could identify you is only seen by the local hospital team.",
-            "Each patient is given a unique code instead of their name.",
-            "Data are anonymised when uploaded to a secure research database (REDCap).",
-            "Only named researchers can access the combined dataset.",
+            "Information that could identify you is **only seen by the local hospital team**.",
+            "Each patient is given **a unique code instead of their name**.",
+            "**Data are anonymised** when uploaded to a secure research database (REDCap).",
+            "**Only named researchers** can access the combined dataset.",
           ],
         },
         {
           heading: "Do I need to give consent?",
           paragraphs: [
-            "The study only uses information already recorded in routine care and does not change treatment. How consent is handled is decided by the ethics committees: in Italy by the committee of the sponsor, Fondazione IRCCS Policlinico San Matteo in Pavia, and in other countries according to each hospital's local rules and approvals.",
+            "The study only uses information already recorded in routine care and does not change treatment. How consent is handled is **decided by the ethics committees**: in Italy by the committee of the sponsor, Fondazione IRCCS Policlinico San Matteo in Pavia, and in other countries according to each hospital's local rules and approvals.",
           ],
         },
         {
           heading: "Patient involvement",
           paragraphs: [
-            "A patient representative from the PPI Rib Fracture Group in Swansea sits on the study steering committee and has helped design and write the study. Patients will stay involved in running the study, interpreting the findings and sharing the results.",
+            "**A patient representative from the PPI Rib Fracture Group** in Swansea sits on the study steering committee and has helped design and write the study. Patients will stay involved in running the study, interpreting the findings and sharing the results.",
           ],
         },
         {
           heading: "What happens with the results?",
           paragraphs: [
-            "The results will be published in open-access journals, free for anyone to read. They will help plan a future clinical trial to find out whether antibiotics really help people with broken ribs.",
+            "The results will be published in open-access journals, **free for anyone to read**. They will help plan a **future clinical trial** to find out whether antibiotics really help people with broken ribs.",
           ],
         },
       ],

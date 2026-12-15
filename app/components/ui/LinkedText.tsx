@@ -7,22 +7,31 @@ import { SmartLink } from "./SmartLink";
 
 type LinkKey = keyof typeof EXTERNAL_LINKS;
 
-const LINK_PATTERN = /\[([^\]]+)\]\((\w+)\)/g;
+/** `[label](key)` for a link, or `**text**` for an emphasised keyword. */
+const INLINE_PATTERN = /\[([^\]]+)\]\((\w+)\)|\*\*([^*]+)\*\*/g;
+
+type Part = string | { label: string; href: string } | { strong: string };
 
 /**
- * Renders dictionary text with inline links written as `[label](key)`, where
- * `key` is an entry of `EXTERNAL_LINKS`. Links still set to "#" render as plain text,
- * so a URL can be added later in `app/config/site.ts` without touching the copy.
+ * Renders dictionary text with light inline markup:
+ * - `[label](key)`: a link, where `key` is an entry of `EXTERNAL_LINKS`. Links still set
+ *   to "#" render as plain text, so a URL can be added later in `app/config/site.ts`
+ *   without touching the copy.
+ * - `**keyword**`: bold, for the few words a reader scanning the page should not miss.
  */
 export function LinkedText({ text }: { text: string }) {
-  const parts: Array<string | { label: string; href: string }> = [];
+  const parts: Part[] = [];
   let lastIndex = 0;
 
-  for (const match of text.matchAll(LINK_PATTERN)) {
-    const [whole, label, key] = match;
+  for (const match of text.matchAll(INLINE_PATTERN)) {
+    const [whole, label, key, strong] = match;
     parts.push(text.slice(lastIndex, match.index));
-    const href = key in EXTERNAL_LINKS ? EXTERNAL_LINKS[key as LinkKey] : "#";
-    parts.push(isPlaceholderLink(href) ? label : { label, href });
+    if (strong !== undefined) {
+      parts.push({ strong });
+    } else {
+      const href = key in EXTERNAL_LINKS ? EXTERNAL_LINKS[key as LinkKey] : "#";
+      parts.push(isPlaceholderLink(href) ? label : { label, href });
+    }
     lastIndex = match.index + whole.length;
   }
   parts.push(text.slice(lastIndex));
@@ -33,6 +42,8 @@ export function LinkedText({ text }: { text: string }) {
         <Fragment key={index}>
           {typeof part === "string" ? (
             part
+          ) : "strong" in part ? (
+            <strong className="font-semibold text-brand-900 dark:text-white">{part.strong}</strong>
           ) : (
             <SmartLink
               href={part.href}
