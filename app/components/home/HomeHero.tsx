@@ -67,7 +67,7 @@ export function HomeHero() {
               return (
                 <div
                   key={fact.label}
-                  className="flex flex-col-reverse items-center rounded-2xl border border-border bg-surface-raised px-6 py-7 text-center"
+                  className="flex flex-col-reverse items-center rounded-2xl border-2 border-accent-300 bg-surface-raised px-6 py-7 text-center shadow-sm dark:border-accent-700"
                 >
                   <dt className="mt-1 text-sm tracking-wide text-fg-muted">{fact.label}</dt>
                   <dd className="flex flex-col items-center font-serif text-4xl font-semibold text-brand-800 tabular-nums sm:text-5xl dark:text-white">
