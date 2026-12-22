@@ -1,3 +1,5 @@
+import type { CommitteeRole } from "~/config/committee";
+import type { PageId } from "~/config/pages";
 import type { StudyMetricId, StudyPhaseId, StudyPhaseStatus } from "~/config/study";
 
 /**
@@ -45,7 +47,7 @@ export interface Dictionary {
     comingSoon: string;
     onThisPage: string;
   };
-  nav: Record<"home" | "about" | "healthcareProfessionals" | "patientsPublic" | "studyProgress", string>;
+  nav: Record<PageId, string>;
   footer: {
     tagline: string;
     contactHeading: string;
@@ -84,6 +86,11 @@ export interface Dictionary {
       };
     };
     about: ContentPageCopy;
+    steeringCommittee: Omit<ContentPageCopy, "sections"> & {
+      leadsHeading: string;
+      membersHeading: string;
+      roles: Record<CommitteeRole, string>;
+    };
     healthcareProfessionals: ContentPageCopy & { dataCollectionCta: string };
     patientsPublic: ContentPageCopy;
     studyProgress: ContentPageCopy & {

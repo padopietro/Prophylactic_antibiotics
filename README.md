@@ -57,6 +57,8 @@ public/            Static files (favicon, manifest, images, logos)
    (an SVG is ideal) to update it everywhere.
 5. **Institution logos**: put them in `public/logos/` and add `logo: "/logos/name.svg"` to the
    entry in `INSTITUTIONS`.
+   **Committee photos**: put square images in `public/team/` and add `photo: "team/name.webp"` to
+   the member in `app/config/committee.ts`. Until then the card shows the initials.
 6. **Social preview image**: `public/og-image.png` (1200×630) is referenced by `SITE.ogImage`; replace the file to update it.
 
 ### Adding a language

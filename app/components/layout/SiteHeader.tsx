@@ -27,7 +27,7 @@ export function SiteHeader() {
           <span className="sr-only">– {SITE.name}</span>
         </Link>
 
-        <nav aria-label={t.common.mainNavigation} className="hidden lg:block">
+        <nav aria-label={t.common.mainNavigation} className="hidden min-[1120px]:block">
           <NavLinks orientation="horizontal" />
         </nav>
 
@@ -36,7 +36,7 @@ export function SiteHeader() {
           <ThemeToggle />
           <button
             type="button"
-            className="grid size-9 place-items-center rounded-full text-fg-muted hover:bg-surface-muted hover:text-fg lg:hidden"
+            className="grid size-9 place-items-center rounded-full text-fg-muted hover:bg-surface-muted hover:text-fg min-[1120px]:hidden"
             aria-expanded={isMenuOpen}
             aria-controls={MOBILE_NAV_ID}
             aria-label={isMenuOpen ? t.common.closeMenu : t.common.openMenu}
@@ -51,7 +51,7 @@ export function SiteHeader() {
         <nav
           id={MOBILE_NAV_ID}
           aria-label={t.common.mainNavigation}
-          className="border-t border-border bg-surface lg:hidden"
+          className="border-t border-border bg-surface min-[1120px]:hidden"
         >
           <Container className="py-3">
             <NavLinks orientation="vertical" onNavigate={closeMenu} />

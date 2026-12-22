@@ -6,6 +6,7 @@ import { LOCALES, localizePath } from "./i18n/config";
 const PAGE_MODULES: Record<PageId, string> = {
   home: "routes/home.tsx",
   about: "routes/about.tsx",
+  steeringCommittee: "routes/steering-committee.tsx",
   healthcareProfessionals: "routes/healthcare-professionals.tsx",
   patientsPublic: "routes/patients-public.tsx",
   studyProgress: "routes/study-progress.tsx",

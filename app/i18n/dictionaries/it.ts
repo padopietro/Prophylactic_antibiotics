@@ -21,6 +21,7 @@ export const it: Dictionary = {
   nav: {
     home: "Home",
     about: "Lo studio",
+    steeringCommittee: "Comitato",
     healthcareProfessionals: "Professionisti sanitari",
     patientsPublic: "Pazienti e cittadini",
     studyProgress: "Avanzamento",
@@ -166,6 +167,7 @@ export const it: Dictionary = {
           paragraphs: [
             "Lo studio è guidato da un **comitato direttivo internazionale e multidisciplinare** che comprende medicina d'urgenza, anestesia e terapia intensiva, fisioterapia, chirurgia e pneumologia. Ne fanno parte anche esperti di antimicrobial stewardship e antibiotico-resistenza, un epidemiologo clinico e un rappresentante dei pazienti. È in costituzione un comitato consultivo internazionale per supportare lo studio nelle diverse regioni.",
             "Membri: **Ilenia Mascherona e Santi Di Pietro** (responsabili congiunti), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino e Stefano Perlini.",
+            "[Conosci il comitato direttivo](steeringCommittee)",
           ],
         },
         {
@@ -175,6 +177,19 @@ export const it: Dictionary = {
           ],
         },
       ],
+    },
+    steeringCommittee: {
+      seo: {
+        title: "Comitato direttivo PATHOS | Membri e istituzioni",
+        description:
+          "Il comitato direttivo di PATHOS: clinici, ricercatori e un rappresentante dei pazienti alla guida dello studio sugli antibiotici dopo le fratture costali.",
+      },
+      eyebrow: "Comitato direttivo",
+      title: "Le persone dietro PATHOS",
+      lead: "PATHOS è guidato da un gruppo multidisciplinare di clinici, ricercatori e un rappresentante dei pazienti, attivo in dieci paesi.",
+      leadsHeading: "Responsabili congiunti",
+      membersHeading: "Membri",
+      roles: { jointLead: "Co-responsabile", patientRepresentative: "Rappresentante dei pazienti" },
     },
     healthcareProfessionals: {
       seo: {

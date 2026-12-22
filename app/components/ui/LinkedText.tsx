@@ -1,6 +1,8 @@
 import { Fragment } from "react";
 
+import { getPagePath, PAGES } from "~/config/pages";
 import { EXTERNAL_LINKS } from "~/config/site";
+import { useI18n } from "~/i18n";
 import { isPlaceholderLink } from "~/lib/url";
 
 import { SmartLink } from "./SmartLink";
@@ -14,12 +16,13 @@ type Part = string | { label: string; href: string } | { strong: string };
 
 /**
  * Renders dictionary text with light inline markup:
- * - `[label](key)`: a link, where `key` is an entry of `EXTERNAL_LINKS`. Links still set
+ * - `[label](key)`: a link, where `key` is a page id or an entry of `EXTERNAL_LINKS`. Links still set
  *   to "#" render as plain text, so a URL can be added later in `app/config/site.ts`
  *   without touching the copy.
  * - `**keyword**`: bold, for the few words a reader scanning the page should not miss.
  */
 export function LinkedText({ text }: { text: string }) {
+  const { localize } = useI18n();
   const parts: Part[] = [];
   let lastIndex = 0;
 
@@ -29,7 +32,9 @@ export function LinkedText({ text }: { text: string }) {
     if (strong !== undefined) {
       parts.push({ strong });
     } else {
-      const href = key in EXTERNAL_LINKS ? EXTERNAL_LINKS[key as LinkKey] : "#";
+      const page = PAGES.find(({ id }) => id === key);
+      const externalHref = key in EXTERNAL_LINKS ? EXTERNAL_LINKS[key as LinkKey] : "#";
+      const href = page ? localize(getPagePath(page.id)) : externalHref;
       parts.push(isPlaceholderLink(href) ? label : { label, href });
     }
     lastIndex = match.index + whole.length;

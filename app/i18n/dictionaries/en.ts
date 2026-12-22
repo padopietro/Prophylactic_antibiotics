@@ -21,6 +21,7 @@ export const en: Dictionary = {
   nav: {
     home: "Home",
     about: "About the study",
+    steeringCommittee: "Committee",
     healthcareProfessionals: "Healthcare professionals",
     patientsPublic: "Patients & public",
     studyProgress: "Study progress",
@@ -166,6 +167,7 @@ export const en: Dictionary = {
           paragraphs: [
             "The study is overseen by a **global, multidisciplinary steering committee** spanning emergency medicine, anaesthesia and intensive care, physiotherapy, surgery and respiratory medicine. It also includes experts in antimicrobial stewardship and resistance, a clinical epidemiologist and a patient representative. An international advisory committee is being formed to support delivery across regions.",
             "Members: **Ilenia Mascherona and Santi Di Pietro** (joint leads), Ceri Battle, David Metcalfe, Michael Bath, Alex Novak, Grant Waterer, Edward Baker, Joachim Amoako, Jane Barnett, Jeroen Schouten, Eder Caceres, Timothy C Hardcastle, Zhongheng Zhang, Dinesh Bagaria, Luigia Scudeller, Roberta Petrino and Stefano Perlini.",
+            "[Meet the steering committee](steeringCommittee)",
           ],
         },
         {
@@ -175,6 +177,19 @@ export const en: Dictionary = {
           ],
         },
       ],
+    },
+    steeringCommittee: {
+      seo: {
+        title: "PATHOS Steering Committee | Members and Institutions",
+        description:
+          "Meet the PATHOS steering committee: the clinicians, researchers and patient representative leading the study of antibiotic use after rib fractures.",
+      },
+      eyebrow: "Steering committee",
+      title: "The people behind PATHOS",
+      lead: "PATHOS is led by a multidisciplinary group of clinicians, researchers and a patient representative working across ten countries.",
+      leadsHeading: "Joint leads",
+      membersHeading: "Members",
+      roles: { jointLead: "Joint lead", patientRepresentative: "Patient representative" },
     },
     healthcareProfessionals: {
       seo: {
