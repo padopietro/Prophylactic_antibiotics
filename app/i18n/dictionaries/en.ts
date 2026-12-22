@@ -187,6 +187,44 @@ export const en: Dictionary = {
       eyebrow: "Steering committee",
       title: "The people behind PATHOS",
       lead: "PATHOS is led by a multidisciplinary group of clinicians, researchers and a patient representative working across ten countries.",
+      about: {
+        heading: "What the committee does",
+        intro: "The steering committee guides the study, from its design to the publication of the results.",
+        tasks: [
+          {
+            title: "Designs the study",
+            description: "It developed the study protocol. The patient representative helped design and write it.",
+          },
+          {
+            title: "Oversees its conduct",
+            description:
+              "It oversees the study in the participating countries, from the pilot phase to data collection.",
+          },
+          {
+            title: "Shares the results",
+            description:
+              "The findings will be interpreted with patients and published in open-access journals, free for anyone to read.",
+          },
+        ],
+      },
+      network: {
+        heading: "Working with the committee",
+        items: [
+          {
+            title: "International advisory committee",
+            description: "It is being formed to support the delivery of the study across regions.",
+          },
+          {
+            title: "Trainee Emergency Research Network",
+            description: "[TERN](tern) runs the study across the participating centres in the United Kingdom.",
+          },
+          {
+            title: "Local teams",
+            description:
+              "In each centre, a local lead and up to three collaborators collect the data. [Find out how to take part](healthcareProfessionals)",
+          },
+        ],
+      },
       leadsHeading: "Joint leads",
       membersHeading: "Members",
       roles: { jointLead: "Joint lead", patientRepresentative: "Patient representative" },

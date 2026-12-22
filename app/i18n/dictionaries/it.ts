@@ -187,6 +187,44 @@ export const it: Dictionary = {
       eyebrow: "Comitato direttivo",
       title: "Le persone dietro PATHOS",
       lead: "PATHOS è guidato da un gruppo multidisciplinare di clinici, ricercatori e un rappresentante dei pazienti, attivo in dieci paesi.",
+      about: {
+        heading: "Cosa fa il comitato",
+        intro: "Il comitato direttivo guida lo studio, dalla progettazione alla pubblicazione dei risultati.",
+        tasks: [
+          {
+            title: "Progetta lo studio",
+            description:
+              "Ha elaborato il protocollo. Il rappresentante dei pazienti ha contribuito a progettarlo e a scriverlo.",
+          },
+          {
+            title: "Ne supervisiona lo svolgimento",
+            description: "Segue lo studio nei paesi partecipanti, dalla fase pilota alla raccolta dei dati.",
+          },
+          {
+            title: "Condivide i risultati",
+            description:
+              "I risultati saranno interpretati insieme ai pazienti e pubblicati su riviste open access, leggibili gratuitamente da chiunque.",
+          },
+        ],
+      },
+      network: {
+        heading: "Chi collabora con il comitato",
+        items: [
+          {
+            title: "Comitato consultivo internazionale",
+            description: "È in costituzione e supporterà lo studio nelle diverse regioni.",
+          },
+          {
+            title: "Trainee Emergency Research Network",
+            description: "[TERN](tern) conduce lo studio nei centri partecipanti del Regno Unito.",
+          },
+          {
+            title: "Team locali",
+            description:
+              "In ogni centro un referente locale e fino a tre collaboratori raccolgono i dati. [Scopri come partecipare](healthcareProfessionals)",
+          },
+        ],
+      },
       leadsHeading: "Responsabili congiunti",
       membersHeading: "Membri",
       roles: { jointLead: "Co-responsabile", patientRepresentative: "Rappresentante dei pazienti" },

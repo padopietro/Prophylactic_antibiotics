@@ -87,6 +87,14 @@ export interface Dictionary {
     };
     about: ContentPageCopy;
     steeringCommittee: Omit<ContentPageCopy, "sections"> & {
+      /** What the committee does. */
+      about: {
+        heading: string;
+        intro: string;
+        tasks: Array<{ title: string; description: string }>;
+      };
+      /** Groups working alongside the committee. */
+      network: { heading: string; items: Array<{ title: string; description: string }> };
       leadsHeading: string;
       membersHeading: string;
       roles: Record<CommitteeRole, string>;

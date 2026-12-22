@@ -1,5 +1,6 @@
 import type { Route } from "./+types/steering-committee";
 import { MemberCard } from "~/components/committee/MemberCard";
+import { TopicList } from "~/components/committee/TopicList";
 import { PageHero } from "~/components/page/PageHero";
 import { Section } from "~/components/ui/Section";
 import { COMMITTEE } from "~/config/committee";
@@ -18,6 +19,9 @@ export default function SteeringCommittee() {
   return (
     <>
       <PageHero eyebrow={copy.eyebrow} title={copy.title} lead={copy.lead} />
+      <Section heading={copy.about.heading} intro={copy.about.intro} tone="muted">
+        <TopicList items={copy.about.tasks} />
+      </Section>
       <Section heading={copy.leadsHeading}>
         <ul className="grid gap-6 sm:grid-cols-2">
           {LEADS.map((member) => (
@@ -31,6 +35,9 @@ export default function SteeringCommittee() {
             <MemberCard key={member.name} member={member} />
           ))}
         </ul>
+      </Section>
+      <Section heading={copy.network.heading}>
+        <TopicList items={copy.network.items} />
       </Section>
     </>
   );
