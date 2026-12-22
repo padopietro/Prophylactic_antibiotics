@@ -5,10 +5,10 @@
 export const PAGES = [
   { id: "home", path: "/", sitemapPriority: 1.0 },
   { id: "about", path: "/about/", sitemapPriority: 0.8 },
-  { id: "steeringCommittee", path: "/steering-committee/", sitemapPriority: 0.6 },
   { id: "healthcareProfessionals", path: "/healthcare-professionals/", sitemapPriority: 0.8 },
   { id: "patientsPublic", path: "/patients-and-public/", sitemapPriority: 0.8 },
   { id: "studyProgress", path: "/study-progress/", sitemapPriority: 0.6 },
+  { id: "steeringCommittee", path: "/steering-committee/", sitemapPriority: 0.6 },
 ] as const;
 
 export type PageId = (typeof PAGES)[number]["id"];
